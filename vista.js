@@ -5,7 +5,7 @@ const BG={v:'rgba(63,166,107,.28)',a:'rgba(74,143,220,.28)',r:'rgba(217,83,79,.2
 const CC=(v,lo,hi,cl)=>cl!=='g'||lo==null?cl:(v<lo?'a':v>hi?'r':'v');
 const CW=(v,lo,hi,cl,n)=>n!=null&&n<30&&!CLARA(v,n,lo,hi)?'w':CC(v,lo,hi,cl);
 const BGL={v:'rgba(63,166,107,.12)',a:'rgba(74,143,220,.12)',r:'rgba(217,83,79,.12)',y:'rgba(212,167,58,.14)',g:BG.g,w:BG.w};const BGN=(c,n)=>n!=null&&n<100&&c!=='w'?BGL[c]:BG[c];const VC=c=>c==='w'?'inherit':COL[c];
-const TXT={v:'En rango',a:'Juega menos',r:'Juega más',y:'En el límite',g:'Muestra corta',w:'⚠ Muestra muy corta'};const POCAS=200;
+const TXT={v:'En rango',a:'Juega menos',r:'Juega más',y:'En el límite',g:'Muestra corta',w:'⚠ Muestra muy corta (pista, no consejo)'};const POCAS=200;
 const LAB={vpip:'VPIP',pfr:'PFR','3b':'3bet',rfi:'RFI (open)',flop_bet:'Bet en flop',turn_bet:'Bet en turn',river_bet:'Bet en river',river_raise:'Raise en river',river_call:'Call en river','3bet':'3bet','4bet':'4bet'};
 const POS={STR:'straddle'};const CAL={pre:'Preflop',flop:'Flop',turn:'Turn',river:'River'};
 const f1=x=>x==null?'—':String(Math.round(x*10)/10).replace('.',',');

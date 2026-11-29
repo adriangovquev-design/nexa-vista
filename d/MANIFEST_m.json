@@ -1,0 +1,2572 @@
+{
+"000": {
+"antes": "0ee3a84a990e9a3d8712b9ff2097c42c60c83adec9462c2d020372ee776e2758",
+"despues": "cc654595e4ecda93eaccf0fe83c77b561aa133afae23f2393b723988c2afb664",
+"jugadores": 15
+},
+"001": {
+"antes": "a80915c0661a55cecf862a54b67b00fbb2b1c96f399bad37a8bf4781712ce2d9",
+"despues": "b396df6cebdb8014f333938f5cceb46a267a3c1056c036008598eebb5200900a",
+"jugadores": 12
+},
+"002": {
+"antes": "058f8da0fd9880ba268e68e62733ed3a4a5d22b52ea13a32dfad405cc31fb868",
+"despues": "155690eda5799da743a8456d0233c2b1fc283580621a5811daa9a6308ab43be7",
+"jugadores": 9
+},
+"003": {
+"antes": "ca17b53604c55be96345579faa290b817f5909de5400a83f4d32fe1996924f01",
+"despues": "835b4ea7787d32cb376d72982b74a2d7436077145269ea41dfeb3084f161aa24",
+"jugadores": 10
+},
+"004": {
+"antes": "6f642f85fe37aa1aa260f2e34c656aae4d0aea5a376e1ff6467ed1b311bb7318",
+"despues": "5adc93b770dbc9b7f3db2fbfc4e4a7f6937506c163f7f7fa2996ab32a1330a44",
+"jugadores": 14
+},
+"005": {
+"antes": "e1da9d06e56b8077e17819eb3149c3930c03dc8f7aafa7b2abbdc39bf8b67857",
+"despues": "66d994bc0e90b8a0b6d16564f9e6cfaefcd8cdf99821eee57ed57be75d25b897",
+"jugadores": 11
+},
+"006": {
+"antes": "a3be7778aae37748118e34e981ab2f2e7330235d1ccc228378ad53327636e6a2",
+"despues": "1baa2a55ee75d2c7e99c29a01dc08d7951f29a442f686b27960631940ec8c3eb",
+"jugadores": 17
+},
+"007": {
+"antes": "5ef6ffc3565997ffe135999584d90981bf913f1fe53040fde3c66cfdb916a56c",
+"despues": "21263ad2660d011fa0f3d66901650c6171ead78ef15f260eb4ff5531936d64ad",
+"jugadores": 10
+},
+"008": {
+"antes": "038b52aa28f3076f320ea25b2653f7227882226874907318ef9363e9073cea7e",
+"despues": "8e6f9e2c0a760b40fcbb9eea9b16e62f185a4d8c0212e34c1de98af6aa38ade6",
+"jugadores": 17
+},
+"009": {
+"antes": "346e1b745ac5dba26030bc49bd258cb11885d133b2280143204078949952635d",
+"despues": "a7043c330daff8daa8c1a77c34bebf4b5b5062bdda3ee2e9cbd590151d65f37a",
+"jugadores": 10
+},
+"010": {
+"antes": "f93873b79aec6a5bf8f501f01345b7a58cdd1c3d405a13bbf64d0ae1db27d766",
+"despues": "b77fd7b54866e721aa8a8e8326560ae1bc8239c693f0db07405dfffe7992c7dc",
+"jugadores": 10
+},
+"011": {
+"antes": "d696281b7c5a48a1e7713aa7a2f50b07f5b4702bc3605168bda7207c2b99cbe3",
+"despues": "76a3ff1ae2318779b7d1f639da7728e11aa0337dd3b41720bb432e9fbe986967",
+"jugadores": 18
+},
+"012": {
+"antes": "ef87e5136c600442b85eaf237b659633caa76296ef6e3b0eb69eafc2b1a1f84a",
+"despues": "f937f675d623833af11a7eb01a28431f821a8ea811d1928fda8783e7952f26fe",
+"jugadores": 14
+},
+"013": {
+"antes": "90ec90ced98b583a7f8c23e06a24164e683f2624669da8f0807b2db46997ac7a",
+"despues": "b0187cb27c16a07e5a1fbd343f1e686ff06a4b1b985aa7f421356dfe9331b442",
+"jugadores": 20
+},
+"014": {
+"antes": "9afb5c7bfc0aa399599d589ce3cbac7c06bae3fd9379ccc37032506ccc071967",
+"despues": "a22de1d844e3172e494ba814fc69c9023c96c18b81e6c25fcc4f494563ce9fc5",
+"jugadores": 12
+},
+"015": {
+"antes": "443d5e6e9bef30fcebdb0286c0f8ce1ee6e8741d9b8aafe1768a9e70b3125154",
+"despues": "2088357cdaa908df374a26e90b249c31ebed7988b85a72dc5e766df800646901",
+"jugadores": 13
+},
+"016": {
+"antes": "7745cf43fdfc9e99ec501b975a864bf2bb8b0ce01172357380353cb5198f4114",
+"despues": "b68ae04d4a121e9bad1edf9dedad6dff644905bef3e8849ef148df92e8fa4dfc",
+"jugadores": 14
+},
+"017": {
+"antes": "37f1d6916287f3f1978018d9b3db336cf8c572fedecae79242538d3ab1bce814",
+"despues": "43a443ecd53058b0ea4b9eee4fcdac65d6f44fc97eefecd1113f590fe43be9c0",
+"jugadores": 11
+},
+"018": {
+"antes": "eef721641a8dcd328342dc674abbdbf529b957a52eadf076b4fce081fc0cfa5d",
+"despues": "d072f7a9f9e05c9866a721f585b9292d00a1dbedb0d2231b0d28b9d683b09107",
+"jugadores": 13
+},
+"019": {
+"antes": "ebd1925fbbf56336fe9009b102fe657f026af79409954056b8ed3cba40cbe0a5",
+"despues": "949cb45608eadba7d20ae39dc30e4418119f725f227fb422b4f6c531788289ce",
+"jugadores": 11
+},
+"020": {
+"antes": "6510b66f5a88b1ef83d54ba38c514a766af57f424eb11ccf5bab80aad2057f52",
+"despues": "8953ae07864e50da62ed851e76f8bfe02c257881afd73dea94889506969f0abf",
+"jugadores": 14
+},
+"021": {
+"antes": "3b5fa0705b4259b94b05dcc8728d3d171475ba3ea50ba51a5e45a933e14f5e35",
+"despues": "9ef831d109585352a3386d0b55630f48fa8066fb99571d8b31d46c1ab1ebd9b5",
+"jugadores": 8
+},
+"022": {
+"antes": "7f97c7b79adaa160c62d2008460439a96b2bbee114de4b5376a95e3a7589fd52",
+"despues": "5dba7d5bc9be84dd1da7a26c7adc12db2ed84d0a5b220dd5614f6975ac9f6a06",
+"jugadores": 8
+},
+"023": {
+"antes": "7a39e1af2129ea6dceeb6f4a4b9365c00100ed968ebc1ca51bf1850786173201",
+"despues": "930d0ea9826e3707cbbc54f856866f3f40eb7198b21396c61050bfc6b9781041",
+"jugadores": 13
+},
+"024": {
+"antes": "b7693b85093870e07864937bec81736a0c2a881e45040afcf429dcfc8d4f064a",
+"despues": "959ea668b1bfe5274926c529661404a74529d954fad2822e879fb25b0d75bc2f",
+"jugadores": 13
+},
+"025": {
+"antes": "d0dfe8908d75dab137aabb601dec4a24be582996b20e901d95720366e169e14d",
+"despues": "67e273cfcbf4e1918b3f87df937be26f20f25572aa6c4466942eaa3b06af54b2",
+"jugadores": 16
+},
+"026": {
+"antes": "9b2098f19543791c29e176551563e5844ca3dd20dea58c3a142c3a980284fcd3",
+"despues": "cc39dd11b4b304ff9d8e2dd21de6afa8aae28407bbd3d66e3d17eacd62a3d2a4",
+"jugadores": 11
+},
+"027": {
+"antes": "89c501596bafff8237dae72443fef34a3e114582cd1e7d75079bcaaf619d78c1",
+"despues": "cdf509a45cec2b8e0bdad3f7076f0decbbbfc35814422a3b3e56139914e909e1",
+"jugadores": 12
+},
+"028": {
+"antes": "0fcb3c04f9a768a0f1567d59b97afaafd371288fb52c58d7705fda88eaf878a6",
+"despues": "e2a58665a97f3c57ca0b5316e77d6ffbeaa00ec6ecb480fe9c82da321504b6c5",
+"jugadores": 15
+},
+"029": {
+"antes": "eb96570d145d180d479612a5b002eee40f108d1d92569e76e642233c311ead71",
+"despues": "19ab1fbfc970c7a482fc1047946c12170690fde87ba5d4ccfa8aa1a63181c401",
+"jugadores": 13
+},
+"030": {
+"antes": "c1aefd2c58dcc45dc21bb5bfa2f0a4f4c55ad70f511e140bd56a505b599ea670",
+"despues": "4d5da83e462fd8a40638fbec09d8d321e98e03b482c40f9e3e08959ebdc3abc9",
+"jugadores": 14
+},
+"031": {
+"antes": "49d03a60d303570becba0ee30766b876062c31efb06b42458dec5cf4f5bc67b3",
+"despues": "689f21b2bfa5e8bc9581a1b1cdc3e6cb07345e3e9a4808166cc9c64de4f7745a",
+"jugadores": 12
+},
+"032": {
+"antes": "ba2012fb2f53c6cc30eeb6c0500a101a672d971735cb4e6295a182eb54fd2316",
+"despues": "7eb43dd41566cc96974372e485e8953e9e3d802ac7c3e06d271d32a87dd28141",
+"jugadores": 10
+},
+"033": {
+"antes": "d2bc4ad2e93866183da98f90c04f508e20d5163fe30a1b23cec8eef360ad1bbe",
+"despues": "290c1fa2717778f35c005773da39f4b27967956b387fba87c61fb630f369d114",
+"jugadores": 9
+},
+"034": {
+"antes": "69eaeb10a36029a70ddaddc3db616675f7f97ba64bfb0f1de5c67a8046859b3d",
+"despues": "f774db7135f69576d6964b89eae548ebac4b23b2421e78b1c50e5336024abcbc",
+"jugadores": 14
+},
+"035": {
+"antes": "ae7d7e14f0df686d37f99250f2449b3d513ceb4ba079b9fe2e0e8f1bcc3dd59b",
+"despues": "a0eb6f130a689ae8c22debe9a255d23c6a87c840e7a23648739b5cf7d28b3450",
+"jugadores": 9
+},
+"036": {
+"antes": "970bdbf42f20eca8852a61eb0f84a00806595590f67d34d0642dde0ee8977ae6",
+"despues": "786780aa011b1e01d6e61032796f840fdc50ca5e752624afbff383bf46f83394",
+"jugadores": 13
+},
+"037": {
+"antes": "e8ab3edb7e377a6142bf0f1d62ed2f9224014aeb73016612419545048077e84c",
+"despues": "dc5c4271970ef77c23c1b3cdd2919bb92041cdd3f9689fb845f26f88a3f311f7",
+"jugadores": 13
+},
+"038": {
+"antes": "be406c1df5ec9eb5e3c17e7c2eb951213bfad1ec1f5c80e7eb2e428f3527073f",
+"despues": "c131d13e86b1affee9af0da8e0e389e2f19383cdff4710f34bf6605ac941ae59",
+"jugadores": 15
+},
+"039": {
+"antes": "0f19f5911f9edefcdfcfad5fb9871aa2c6c40c4f142900ae2bc4430b96cf39c3",
+"despues": "110c7e89ce4592a3f882875855b7c3b0bee490ba5b2207eb429bb0d23b953fe7",
+"jugadores": 8
+},
+"040": {
+"antes": "1d303c413c42a02c09de233e2d1fe61a9de45251e767bf1c13525394a4ae6a24",
+"despues": "2fedaa41376988cfe48acdd51a311bbd849683bc2d7ff1a8b100b90a43d45671",
+"jugadores": 10
+},
+"041": {
+"antes": "b6a1e1a8d1cc550edaf619523fbfbad950420b46adf32a99d1f17bc649dbe36e",
+"despues": "187c16b102d003ecfd3228f3a36c1578adfe0cc81a37990cbb06e886a0be9000",
+"jugadores": 13
+},
+"042": {
+"antes": "21edd729446c3c32976d43503e577d544938d0d05d14578948c8030b92eeaf9e",
+"despues": "e00c45c3534f908092578afdd81a71a79bca3368a26e722a405ac6227160c4de",
+"jugadores": 14
+},
+"043": {
+"antes": "68f0b93a4fb0de2ac363870ff2fa8d7d184f1389694b97ad2ab9bc178d2a63bb",
+"despues": "05711f0c744ca4f75b00b91a689c588fb23e1f18acdc39564997ed1660501dbd",
+"jugadores": 14
+},
+"044": {
+"antes": "de11fc4fb26bc6c052a39aeeca98b5bcd5006d14188502681359f7dbce61b74b",
+"despues": "8e2ec7c8638a142e28ba99e509738a82f21ec2ee3e48bf22160d9dd3f75fe7cc",
+"jugadores": 13
+},
+"045": {
+"antes": "9fe0feeafa3baf6a383a585b7b4ae6eb423d4be48625a9588383f7e3754bb8d9",
+"despues": "fefdb8c9503af18a77c4cbe01463ba3fd974b5592feb8d82586cf8e8c8e73d42",
+"jugadores": 18
+},
+"046": {
+"antes": "9787d379d291b643d8825aeb8bea51973ee27935a85f3da61d494f5d94a0da4a",
+"despues": "8aca19285229341b54d0762bb32fec23b56fdd51952c9fb247d0e7263310a4f9",
+"jugadores": 13
+},
+"047": {
+"antes": "7cde7500fbdb68ab27a7325bc6d7501ac0b6a01337f39b8ec3a0fab5ce0f159b",
+"despues": "b97d7bd48bae30c28e4189c6284d1aedfaf4fd2eed36c04ad3e10ad289cca81f",
+"jugadores": 9
+},
+"048": {
+"antes": "e1ce8ad8ae10421fec6f3043f99843e0ad3ff87f66f3464874d0dea8f09ac153",
+"despues": "3d5baefb7a6990b87522242c361b8ba24c6d90b97f09dc814b48596b176c8400",
+"jugadores": 8
+},
+"049": {
+"antes": "ce6a3c80a6ea9fc565e4cc378ce3dc9e563f67cf289a6838b51f44882ab28f22",
+"despues": "4400d0eaf35cdb1edc9e2520b62c1cba62ce461509144f5a3f27445d1ade57a1",
+"jugadores": 7
+},
+"050": {
+"antes": "caff1bdcfa550c53b1534e709f75c99637b0a03fab925d4bd564147ce7f6c08d",
+"despues": "298d3895a1001fd52cb3fb55d4aaee717884cd3aedafeb8b510912fcd32db323",
+"jugadores": 16
+},
+"051": {
+"antes": "49f6cce3b64c33c0725816326145e3283764b983ba40683f0de44381d40a7412",
+"despues": "33beff5c4f631a302b76f6357ebfdbe488fe05f21e6bcaa854fae7fd9eae3ce5",
+"jugadores": 21
+},
+"052": {
+"antes": "bbe9ab10a6eddca4350bc3fb193c06997c7f9759324ff93b275087db8cf8778e",
+"despues": "32daf4095480fb360f6bec5a52f1f21f586cc93cd1db27d9e2973ac8e996b216",
+"jugadores": 16
+},
+"053": {
+"antes": "68876d709d9dc84f871c6cbafedf18eebdd632897747d4c09bdcbce1046751a0",
+"despues": "4bdc975780d4d6ec0502fc6934ff705d89f533664fc4cd53d5d8607502ec132a",
+"jugadores": 7
+},
+"054": {
+"antes": "a359e50bb476acf9eaf6beaff7e120b340fbe2bd3158a37ab63d1a30363c2b47",
+"despues": "02fe089dbc25bd272edf3c54e39ba9088a99e050085254ca38e8b443ccf878c4",
+"jugadores": 11
+},
+"055": {
+"antes": "dbb48991c75fd35fd5c59ca309b7c8a80761a3d307ac50b70a09b6e34566b3d4",
+"despues": "ee4ef320a220ae97ec7324f866231bc95078148572af254c0bff9674249a6696",
+"jugadores": 9
+},
+"056": {
+"antes": "2097436ab9901c073827ec71b126ee7a76c04008fff9df915165362b0533d386",
+"despues": "67a3c4032e970b098d2932488af3cd5266b5253463468a8d8c0b173f5d0319a2",
+"jugadores": 14
+},
+"057": {
+"antes": "05c033bd5186ce1b3827e0342db11c64058b118a65d39c45ec6a5033131ec82f",
+"despues": "3566c322e32904f1882a8d56f57ddc3922cfe59d41aafd48b8869b8ebdb970a6",
+"jugadores": 11
+},
+"058": {
+"antes": "d989b3a61a927409361c173556705394cb6c182718dc3e0936169c26f5f714ef",
+"despues": "f20e15fb5fe97e69ccb8d5787952296ad92eef065697ae71020c4dbe736a445e",
+"jugadores": 14
+},
+"059": {
+"antes": "55f54f70d5027a552534d51708fa41dbdbd12c76ede5e115b4f9b1fc8474ed2c",
+"despues": "dce8136329d97b46f24a9fcfff7439f313687c43031235b3a9096c25020a891c",
+"jugadores": 8
+},
+"060": {
+"antes": "dcbd5ed33c529d4aa3ef63b562e93611db67a09e7a7373d6b5a2c97867ef1039",
+"despues": "074229d180207c7f7e8af4f380ca8fc069daf855ae677fd9b17c81038cc9ad6f",
+"jugadores": 10
+},
+"061": {
+"antes": "c2b5647851ca0f0f7b1d7f553bf94f989720952ae14778f2d141f8deea796c7b",
+"despues": "9be0ee2305fb43ebf8e298f297ebdcbd515952e9aa7264220d113db0ef1a7e55",
+"jugadores": 13
+},
+"062": {
+"antes": "624a03f99fee09cd301d9864f0640194d93a2088d0cb11dddeebce00d708f8f6",
+"despues": "3cfb561188d2d67fb538801302934a2a28448d2d6785c402640c5186714d11a7",
+"jugadores": 7
+},
+"063": {
+"antes": "ca03c135290f6257b84f39fa324d3d9567868425c0ec0c115e0e130458dca2ff",
+"despues": "97fb0014e3a7bf4f0ae6bb8bee596044ef18f2416aaae57a28a062f443ffd2c4",
+"jugadores": 11
+},
+"064": {
+"antes": "8d65c50a172b722ed44954267b0eeff3ed6dfec8c125e84da28d936c1c47f422",
+"despues": "e77d4a249ed3da4283f7811623f5e8201c29602c0e2a6b3e808a1c9794cf36c1",
+"jugadores": 16
+},
+"065": {
+"antes": "3569319dba0a375a63f07b5e2e93a5a362cfcb37ec3b817574c43e4dd6f41b04",
+"despues": "57cca18a5d74c5d97ca53648bb53932e13a0855f826e60c2fb61c019ec2fc14b",
+"jugadores": 15
+},
+"066": {
+"antes": "48d2fc828bf7944ac1b4f97aaa9d20188364874fd0019c444ee90ea07a999826",
+"despues": "1b60a3e2f237843cbd51c5d2a4402c23793c8f7bdf94b6287b4a76c835d542f4",
+"jugadores": 10
+},
+"067": {
+"antes": "bd3bff0fa0cb06a8a2ab6939461d5f4c5cda082ba583d2012447815b782b6fe1",
+"despues": "4cba1425b3e70daf5b7c763e80feb8e6f8fc52e4559d73c944939c3c7943c479",
+"jugadores": 7
+},
+"068": {
+"antes": "ba280bee9745528d27f321bb04acbd6ba5e4c8364ea7a8d56aaa1cc57423bf7a",
+"despues": "38a524b7bca73c7869faacbf2a4542839bba095205b0d6c23c78b314aea7670f",
+"jugadores": 11
+},
+"069": {
+"antes": "2cfcca0cf144e3072d8640a9d634bc92934d65524c0c80a9c4baae5485a1699f",
+"despues": "127225157e1ea55c6f767a43256167c0e85be5ee0f04259fddd084848d842253",
+"jugadores": 13
+},
+"070": {
+"antes": "e31ece65ebf069555b87192c764e57d5c72a24047272bba04b3395e1a071e282",
+"despues": "4307068c324963050e040a3736fba8eaf550866573f5c97b767c3a7fe1ac5c39",
+"jugadores": 12
+},
+"071": {
+"antes": "aec565747d79b79d05af192d73a59f2e9cec379d427466e518fa4af794f21850",
+"despues": "51be57df26242c22582eaeafa60b9f13602d9b35b5f344582af18b04114a8adf",
+"jugadores": 19
+},
+"072": {
+"antes": "3c928968548c54d70adb4ad1dd300afbd53cadd7e27f849fd1f447dd2c809d8f",
+"despues": "bc13cbd7c52773c298ae15441737e245d63ca3f2642469028c684b747e7999df",
+"jugadores": 12
+},
+"073": {
+"antes": "2b1f600a263b74b404149d55d5fc1400271edc3570e70bbaed52d1e06cdebffb",
+"despues": "da1eff7182938fb7e5af78e7a8094251ba41b20eaf058f0d27449fb474f7ba1a",
+"jugadores": 14
+},
+"074": {
+"antes": "80f878e22b1ff7a292a682df12c38c7ea788dca7a40e4a915b27459a4caf2dff",
+"despues": "23ac36a0b7d71306af4711cfb3c0846414eda02484d40096a242a17791beddae",
+"jugadores": 18
+},
+"075": {
+"antes": "13c209997f218194b3c9872034fbd2d79e0bcb14e954c9e64c4efbc6784e25ad",
+"despues": "acbcbb467acc30a36c61ef405bacbcf102046789ba59923ec9c2bc298209004b",
+"jugadores": 12
+},
+"076": {
+"antes": "929ceab2d3dd1b7d5ee682144926e237b9718bfc1fb64789d0a6a2560f6f11ac",
+"despues": "c34ff93e2b7fd1442bbae1a9b9045ef5836f745597df00bf80a6e06a29230b47",
+"jugadores": 12
+},
+"077": {
+"antes": "26a8025f6071f2861cdbb82c95e45d8d04538bb46a736a33112c2c5a2760bdc7",
+"despues": "b8bf7f470f6cefb8c923af892a3b7430e3cf0b7b05427993bbe890a19da52458",
+"jugadores": 11
+},
+"078": {
+"antes": "c0cfd7c37a25237416036a622ff3bbdac155a6f1943efbe0f55f9322a9d3d4d4",
+"despues": "b87340b13c92477f312d1f5b1795adfd9d8b0369a4e331a25e95ac0eceeaab6a",
+"jugadores": 8
+},
+"079": {
+"antes": "64677c52d118f1d50ee051d6513f6328724a0c90a72bfa4bcafca742ba96a294",
+"despues": "2031181e783f5c4661a3ac194e8447cce2b6ab83f7cfc4f86c4e4d91cfeb2922",
+"jugadores": 18
+},
+"080": {
+"antes": "b4fcba87139ad27a1bba38a2c02804f3a8eada3f7dfaf3c22ef805c2e224df54",
+"despues": "6f24df53a8bbe2e36d82bb7f1147dc3e21a1cb1b26056a0eb194404c23e3e98c",
+"jugadores": 15
+},
+"081": {
+"antes": "0f1ac1fa68c2ebe6b1322255f65f9896ade5275d45cd437fcf53aeecdb52fdf6",
+"despues": "e84290ef01c27292428a70c30cf4a1c360da9c416017015afdd79d0a9722e81b",
+"jugadores": 8
+},
+"082": {
+"antes": "09124398781676d3266948fb765fe3500c1da7bcf8f855b176bb92c3a9a28589",
+"despues": "a93eef6dfebf117bac4f6a3f4ebcc3252c93a7528ca04ee392d0d7db3c63fa13",
+"jugadores": 9
+},
+"083": {
+"antes": "67808d1e832f2df7b2e7b5b3baa75e94bea2990eca4ed99eb6e79f75a5f35632",
+"despues": "d76a3e391c322ba522b0d2366411012a8bc425acecc7380ce1207a7a20f4c82e",
+"jugadores": 10
+},
+"084": {
+"antes": "5c7178569f43f164e1db090122573f9e331b1519b27ada98a33a8384d6c3dd04",
+"despues": "2edee752796d3b42ab769914f3e1e06f5b7d74f96b6400c44e4d997327e68b34",
+"jugadores": 12
+},
+"085": {
+"antes": "7abd08c7ed0c66dae93475ba25139506bfb8a44f543102c1c792ba129d1333b2",
+"despues": "8c752ce56b164e8550766722de13baf531c91c15686523cbd6129b8f914d870e",
+"jugadores": 18
+},
+"086": {
+"antes": "534cc302a6d56ba1b52f514a6c61a9c6f2b18e4716d623086209d4b499c8569c",
+"despues": "5eb60c60df7c8d840b77cd52c9022df6d6d19ede873dd99dd9ad3b989ad55149",
+"jugadores": 9
+},
+"087": {
+"antes": "ee729e041646b502059b9855630f311b6c72c93a5de2952e0d24134eee0921c0",
+"despues": "fbe0a38992bc3d9d3b6b741d6f24c9fe2eb1e5582d64e9721b5ae739d8da76b6",
+"jugadores": 7
+},
+"088": {
+"antes": "b8c644d04d569605c3f27c225e10c2835389316e1040cd3c8f07240664738e13",
+"despues": "8036f36a8cde9bfb8bd6714c7dc59161159dcf0c281b7a3f6ab943c7d16c7bd5",
+"jugadores": 9
+},
+"089": {
+"antes": "51dc2c2c31aa015ee459a111de91f52154db5a48270bb3e3506ac8454ca06639",
+"despues": "271364ebf271d307bf1b3b616f9382c601800fd527010a294944214ea96a639a",
+"jugadores": 15
+},
+"090": {
+"antes": "93a3ca98c8a4abeb7225b7305a9eb0c94fbfda28e10da641e855a21f4f07e408",
+"despues": "85cf604ada0e6af59b1c2346bd22fede489ff0c74b3075279d455dfeb3305900",
+"jugadores": 4
+},
+"091": {
+"antes": "81bd9c0ff63871dbb6d12371f35f40037a2789a2e1400327e4d570c2d057edb8",
+"despues": "1598a0b89c65c8fabf637fc47c908860bee7ecec61ec04ce017637ac713db3ab",
+"jugadores": 13
+},
+"092": {
+"antes": "92e0b84e447921eaf74e2820ba4f893b3b85522e6ffeba25c1a24af000320a4c",
+"despues": "0ba00141e052744ada2b50b72546a37f7961134bedef29b062dc4bf26f5f261c",
+"jugadores": 10
+},
+"093": {
+"antes": "b334c320fe6d927a50c93ffcb5c8be2352509baca2c28859348ddd18a61aa05b",
+"despues": "e3e6185d8a41b24cc0f44e469f831d4c07328973866a37ad16d2e2ffefe3bf50",
+"jugadores": 10
+},
+"094": {
+"antes": "fcbf6397e0d8bfe1c439ce20e555f32195c3c1a545642a5d1190b3e856e818df",
+"despues": "64ad1debd9a92f009976fa18ac1109a015524253e73603941d8624b6a8cc69b1",
+"jugadores": 10
+},
+"095": {
+"antes": "0516d0797a725e42fa5ad3f68b484ad899a2dd1e48c513314a11d044bb30599b",
+"despues": "bee6124adcf83ae7697b6a6f3a813f988571172b1b03af5ca0ce55f40e3a2ee1",
+"jugadores": 9
+},
+"096": {
+"antes": "b60be92aab31112d6ccd373e3e50aa5b0a9f90e618192283ae69bb61a10855e4",
+"despues": "8df08aa42ac026a0ae7fa1696d0456ba8ac3a7c2d0707636e6cf0fc320e91448",
+"jugadores": 12
+},
+"097": {
+"antes": "3c1a52621b31d75108b281c1239dd7178f4eb7bec9e19268b11833e3b4445954",
+"despues": "babc5d8a8e2155ea13578ec680f686a9e1024ea226d071c91de1faf4b3f74d60",
+"jugadores": 13
+},
+"098": {
+"antes": "8f7d99b0a7c740310532ec940669cab79acee02bb813ab9e75cd1a37fbf95b7d",
+"despues": "5f424d479d800c502b38bf94a4e60f037bd11d10b602843baf3b596fd57f03c0",
+"jugadores": 20
+},
+"099": {
+"antes": "56c286e0ed9698c8e02d606e6b5a1346afba6696b50704c0ebbfb7886e47285f",
+"despues": "8c3444622c31e21c455f2ecc4c10f4f066848d6f04c2d713c2c263b81b4cd363",
+"jugadores": 9
+},
+"100": {
+"antes": "b2d944d74f3f4725625b29118fbd7578d47a08f55e2253eca14c9c378d1860c3",
+"despues": "c20fa67fcc8c5d721701096b38d4113acb15b6e27559f201dc92ff28d0eea1b5",
+"jugadores": 8
+},
+"101": {
+"antes": "519565d532871aa1cb318d6997d328835365b4c9c1128c8b512f474eb380e087",
+"despues": "072fb22dd4ccdbe03f9b05c08c5d290028ce5e2f7bb99a4f7ac84782b2d73f72",
+"jugadores": 16
+},
+"102": {
+"antes": "4ebd7d4ed6744a76a01b21c01ded99ff06d4ba087196b9b97018660b344121a6",
+"despues": "3f4e974eb481bbb192c9856a0d7cf20d96140e5ab340e2f7e0bf4c922c5f2252",
+"jugadores": 15
+},
+"103": {
+"antes": "6ba19ff394fe2c10f01ebe67d295bf7e2c18a0287cd66365fa728c3027abc9a0",
+"despues": "ed4deb259f7e7be2ec730134006359df28f9a532bbcf496988333eb8a18bc69f",
+"jugadores": 6
+},
+"104": {
+"antes": "f3ef5b7414ddd6405c4957c3569d3534be2683b71e7a0dab83f86ab38c26b90c",
+"despues": "99d39878fe41215ac9d9716a379f977b6e285fd4a227c3ed9144403c26b2381a",
+"jugadores": 12
+},
+"105": {
+"antes": "bc652c8a8bbe5f0f88196a0b07bc48885b83865202f584852af99098f4a8a649",
+"despues": "d6d3b595828851a4cb86baf7f131d437e3365be464c91221770a2d577d76551e",
+"jugadores": 14
+},
+"106": {
+"antes": "30f3021c8ade704f4d6844360b02bcc1207e245e1340eaa81e23630f57bbd0f4",
+"despues": "a5349ac7a240659de9e13047730f4ef104d79cfb992b85ec453703c12bb87c8b",
+"jugadores": 11
+},
+"107": {
+"antes": "7de8c52978c6bdf58f093d6a9eea2b037e35e85c44a7071f919d682ed16c3bc8",
+"despues": "9c427e9e2bfa774ba03547ca79dbb8eb3dffd167fc96fdc130b6022693569bbc",
+"jugadores": 8
+},
+"108": {
+"antes": "406ecf3add83cdf620fc61541b15a3f659b860f91a9feecd17cb9bc5114ce59c",
+"despues": "7b06a6d0288c5b8f6012faf6c886d9098c94be2d16ae326bc2149221042efaf2",
+"jugadores": 16
+},
+"109": {
+"antes": "e7aeb01e6cceac3371234034cf185b13435de2ecae67fe49a3aeb47686a0a770",
+"despues": "0ba45fbda0eb8982325f2958d7c285b6dc642d3494c5ad06204c6517317cee41",
+"jugadores": 16
+},
+"110": {
+"antes": "63e1d24a48fdd7955eea0fcc86cfad12f476c61c4a3bcb1573831c2a23236601",
+"despues": "c913a8990c541add04ab59ce3d4647546b5a198e86fa373ab5cebc4b7c6587fe",
+"jugadores": 8
+},
+"111": {
+"antes": "d932288fa6cacf23b1498f9c85911c6917b837eecec6a55405a0bda4058e51f9",
+"despues": "6af8016d2f3250bb77f87b09af2a830a703fe6dc9a95142fab2077262deee310",
+"jugadores": 10
+},
+"112": {
+"antes": "3d8c93734a05d2af115837ac17e12f70875c19a822ac52d2238bb5981c89ecf6",
+"despues": "be9cea9fa8e502e714ed1cd054b944ee95fa6a77acdf2c5cb16961302bd16a77",
+"jugadores": 9
+},
+"113": {
+"antes": "03cdcfed9828a0fed37d454e9b30f4ceaaada1d8f6ab271df3bd92396bd4d51b",
+"despues": "4f1280a36872530413442bf4e9e2fc222739da359243060bc33b0fb215a274c1",
+"jugadores": 10
+},
+"114": {
+"antes": "8c879c65f967ee1beccf0d19aab93a1391db09bf272e9603dbfe5ff8ad6f1c12",
+"despues": "d1a3e7482bdbc12933a6ab154c5f9c19aba3e6dabf301af25c8eb428b1bf7ffa",
+"jugadores": 15
+},
+"115": {
+"antes": "299d0f1319b8866eb99bcd8edc331b88d08e630bd4e2fb6be84dc6c52bc976cf",
+"despues": "3152077bf543aaf002dd0bb7dea1089c7ddf6d0d7ffad39e3be29e99c807a475",
+"jugadores": 9
+},
+"116": {
+"antes": "6c9436cf84b7cf3fb08d331c9650ce37cbce114fa5f6805d393d83a8c6af0b2d",
+"despues": "08718acc688b49ffce4ed89b295eb5033d7d7b754662ec71363deed48dae47e7",
+"jugadores": 11
+},
+"117": {
+"antes": "9aa083681642e6473083b900c57e0169b72accb21327dfccb9733f8330fee793",
+"despues": "8851814d224f14405b8a37d195c9a1759a1703468d3cc6cde780e042259fa06e",
+"jugadores": 12
+},
+"118": {
+"antes": "daed33ab9edcf1bbb8adf1cc119e97f1cd81fbce72b11d923a9dfd9f6d3eca88",
+"despues": "ed3cee5dc174aedf61c9b44e483bab327e24e89c8785b81f38842586ab5ceade",
+"jugadores": 11
+},
+"119": {
+"antes": "48b1bcba760cbb7bc83c97c88fcf7cb27376af53afefce2a4a59c26f416f9517",
+"despues": "7d4768cc707b19d38d8bd5f866323cc9e381d9104c2d01606638f7a1c98b4e2c",
+"jugadores": 13
+},
+"120": {
+"antes": "03fe681c842e04b8838df1a7e0e2d6fd8625e7c3f3663bf686908ce05a939035",
+"despues": "176dda49f8485bfa0f11fa4fcf3f2e2df72535b1462437281b5eb9caa5e6fc86",
+"jugadores": 12
+},
+"121": {
+"antes": "c9a17d47f6393767869ce0aab8f8fd3e4e5691f5dce086b96c7b6da70a7da1a5",
+"despues": "3ddac33a0f2c7d47f3b557580f2fda48f793768eea61a0f77708169855224736",
+"jugadores": 12
+},
+"122": {
+"antes": "19bf3ad644b29d51e8a0251ed0ec9ec4c5dec0beb34f6b998a5d211fc8c89ee8",
+"despues": "a74a447761d8bd12f4e90082a31a9a22104cc3e258f24524d76495450539b587",
+"jugadores": 12
+},
+"123": {
+"antes": "7a1aeb5a6b4dfdb70fba204a29227c56cf5ecc738368bd1c7279beb9f03be290",
+"despues": "f8c73cba1d0e841595b9cbffec4b781c70a54e46dc9ecb547e9be13b1c30efcf",
+"jugadores": 9
+},
+"124": {
+"antes": "d75485854a67db9df1c3e3327a74f157b7ce38cb30cee465b45bca0798bcfd79",
+"despues": "6332bdeba46ad37d4be5f18501e9e16901eced7288a607c9c213f58b73f2d717",
+"jugadores": 15
+},
+"125": {
+"antes": "8f076b75e6d58401981ce80c2693e55907983458a7b56387b6046c56f0faf612",
+"despues": "e611cdf4682809561c508efbd657c1e72590656b90a3295e4c2aff79416bbe97",
+"jugadores": 11
+},
+"126": {
+"antes": "ea3b6cb611b937cab23964b36296288af60ce58afdafce5abc83e7fe5d7d36f5",
+"despues": "9cc5613f1d0b913b1c9b956650e2cca96e7e992ee184cbf89522cbec889286a6",
+"jugadores": 12
+},
+"127": {
+"antes": "c69a17c73959a7db2ae0b91a210fb6e4a6ebe25a4ff454034852512769839e17",
+"despues": "ed583fc2e88b08f32bedc864c88ee1ad8c9410193189349b36ba69a925dc9eeb",
+"jugadores": 10
+},
+"128": {
+"antes": "dae419062c93e60592ea8a2ba814525091aab0ee93fa58b69f182c32af3c526e",
+"despues": "c6bb613b58113a4fc5c9b2c287e7a979cb68acf8a65080e4bfbbd48743e0a371",
+"jugadores": 12
+},
+"129": {
+"antes": "c6a3688d86b6eea76e0600893683dc8f661068bfc8bc84d474b14efcca9d4497",
+"despues": "b7564cb254ccae5757972e62fb89d998426d1c5d0dc6b1ccff462b6e8ff6eb95",
+"jugadores": 10
+},
+"130": {
+"antes": "b6b44e970c5834ceb17458746ec772d4f56b25fca383aeb07b297f5e6f3cfdbe",
+"despues": "d6e90fbef12432bc02db040e76a224fb2ed7181553fdcfb542e6ae59e9e9e05a",
+"jugadores": 12
+},
+"131": {
+"antes": "56b79e16ba4261d6069353cc79794b59aa7b318a76f8460f1ca8244f40ae8ca5",
+"despues": "20bb5af1e309f4141801b1271437b4420c71b6d5e5cdd90b275c7a635433c42c",
+"jugadores": 11
+},
+"132": {
+"antes": "a5f814c4757452789be1a6cb1ca6471365e480375219fec0b0213597e81c909a",
+"despues": "47f08a6c38bdcc572c7a466590256ea8025a2405ed76cbc46cd2650c0a1c4046",
+"jugadores": 13
+},
+"133": {
+"antes": "4af14864a70163d84be564d595a50afc27ec6c9c3e45d3968c2e89d514db6efa",
+"despues": "f797d09b250c10067c6e6541301f62a5d5ca5e8039ce58e8ac4cae79cfadd69a",
+"jugadores": 15
+},
+"134": {
+"antes": "cac7c917e0e6154c655fdf3ac95df0a1461cfae5c4b4dc6bb1516e53e7814184",
+"despues": "002b38ed20fef502a6c573567128bcbd617c68d56ab39cdfbfccd77ee5895565",
+"jugadores": 9
+},
+"135": {
+"antes": "80360c157a5442a9f5daf443197bf2c864055e17c5b4d636202a010640b31368",
+"despues": "6ba466356082e8da531c15c0e7fbefd5adb10c7aef5cdbbee9cb0b7499a60db4",
+"jugadores": 11
+},
+"136": {
+"antes": "4700b21011ab17682c3602a821a0fd7b87b70ece625e8d1a50ff4947c4ac39e5",
+"despues": "fdd1262747fdf8c0cae164c6bf7f19cd4fd34b63c496dcfd2a9854394abcf72e",
+"jugadores": 14
+},
+"137": {
+"antes": "6e35558f2ed7a936876cde9218046b670e8d22265ed6d782408059f908407924",
+"despues": "315c1daca7ec14bdb85ab2deb860126d0ee2391c0556ab9fabf207f5e5d96db8",
+"jugadores": 13
+},
+"138": {
+"antes": "7f0d6f965086d6379bfee9031fb5f7b45a919051f348860db20302f235b71e6a",
+"despues": "7f3dc15bfc9b39a30a44394346c998ed7fcb36a1033e24659278aa8d02303583",
+"jugadores": 15
+},
+"139": {
+"antes": "e40cfeb753fb50eaba78b8f5ad564497a21f2d846eb0b77ce460199d1a3c5d1e",
+"despues": "665413327e0e30c43df994e28049a8c51b559dcd7c3fbc24c3a895a8a1d67199",
+"jugadores": 12
+},
+"140": {
+"antes": "30f05332613df1d67eb6d0f0d3b95290a5fd4193f7c0429dcae35582cc0de866",
+"despues": "c0a53b1afc77c7e074f81bcbaa6f1db601e6d940b58778559a01f91019591bd3",
+"jugadores": 10
+},
+"141": {
+"antes": "36c9f8ae45b7e76f1d34d89a4adf8304f5aabe368881291483fa93310fe238b3",
+"despues": "0bed341d5f4bd5c9f789c1512809b8d2a66d6a352cab6f47f4c59e1a747756b2",
+"jugadores": 10
+},
+"142": {
+"antes": "8a4c9331969bcdb35f9ebf989bd718fe6ca299cb2e3e2f008a6c1f6976b5b268",
+"despues": "95ef9894ea4bdb1c9096f044c3d69fbc47f3c5e00a52606a382bfe234792acd2",
+"jugadores": 12
+},
+"143": {
+"antes": "e3b52dc60d38956035b27a7d0bf41395b780aa0a334f8bf79d45e0746329ef6c",
+"despues": "f0648e13633e354d3c9449075486b9f489204a9bbd9e5eb97f3e1af325baa499",
+"jugadores": 13
+},
+"144": {
+"antes": "88b720c0ed2906927d735180465bc43f140975e6bd29b0e77a9d5bbf4253128b",
+"despues": "befc03ba2cfe4781f85abb62221eda3da6538f81b08625a678c5cc246ae7da0c",
+"jugadores": 11
+},
+"145": {
+"antes": "976c69147e44d0539e49734ac5a6cc753c82106fd2e984e6efbd4a478d72e0c2",
+"despues": "b42000ab9b881060df837aacb6a55397f1d4fe8f03e8f95ce4378c9db0ebee25",
+"jugadores": 9
+},
+"146": {
+"antes": "28edae98664be6624bed2d811d5e7d05f1465b2d5fa6002966c5e80c125cd040",
+"despues": "6bc2419cf6983d6eb18a6f757175a893c66bd3eb469963ccc9c7422ac0a77cfa",
+"jugadores": 12
+},
+"147": {
+"antes": "5ed0be848edd898d58a112200e2a955be0151e055873e07880ef40d9e0c88b7f",
+"despues": "c666ff0a6fa50e2498284587afd70657e03e756534de6f02d85e87a86d7b6727",
+"jugadores": 11
+},
+"148": {
+"antes": "49498d7e9a9c395bebf74705fa52363afadc0b1f9b2fac39cb24a6df3d1bf514",
+"despues": "fdb5f1229403172f3cdad904d39782701c26a930080a542bc393eb3b220c411c",
+"jugadores": 8
+},
+"149": {
+"antes": "83aeb4ac42c877eab957564bccefb58943be64bd1fb5a3c5e3a38b967d4993f9",
+"despues": "5abe0f000ae06b63437cf75c586de945df8749d1302ba61012e167b415a20602",
+"jugadores": 16
+},
+"150": {
+"antes": "c698bbcd2e36ab4c344fdcf931d5c4e0d39f69e570bb38a7d504aac00ff123c6",
+"despues": "97e2b7da13745d264c2151add7a76a728134dc5bbbe0870db98a26d50c259adb",
+"jugadores": 8
+},
+"151": {
+"antes": "c767ebfa942bcd2a2f3c0de12b15689968abd30792821994a555aef4c22d5973",
+"despues": "e45c8031805ce213572ae6c5c5bc676eb478900b1968d0621c430eacb353940d",
+"jugadores": 14
+},
+"152": {
+"antes": "2ba685a8a5afad2629ce0a62e45212e1cd5df37e4a4bac2b0dbe3866141e21d0",
+"despues": "f40f078b065ce82fc0e777d5fbf9303e4295f613402e558da3a9be75fe7aebc2",
+"jugadores": 13
+},
+"153": {
+"antes": "e728d18ad40b7c1fb06c45b5d61a9875cc5f249d80b12c788f1f1d649930e290",
+"despues": "f9ffd0712ce8857cccbeced32d2f7e10e8a64ad2c72aae892865f2d6b48c4012",
+"jugadores": 14
+},
+"154": {
+"antes": "5059f3936c6bc1b3da60642cff7c47056d87b755792f24910793faefee01e8f9",
+"despues": "263eb5c4fa10205ab13f9e8197af3d66288f00611d633be7fcd8a21070b02a3a",
+"jugadores": 7
+},
+"155": {
+"antes": "7ce45ab7c67b1d8113c20e57f022edd1fa1dfae3f71cf029514f043bb416351f",
+"despues": "aa0e7847b3725ea44c9237f8103ebbebf87cadd549048dcc8b48967047b61937",
+"jugadores": 13
+},
+"156": {
+"antes": "b3abbed658fea66a70048213e1ccfcf9f30d12d76f34be7143c5a30e37b78f7c",
+"despues": "8d184402afee586c813b43c99e653db1976858ff90697100d6b289066f6f4545",
+"jugadores": 12
+},
+"157": {
+"antes": "bfc5d9d4699d6bf739ff9a8c60c6d59454af2587cf26d62fab770c9ae7fe2f21",
+"despues": "58280d01af3bf6b2339f14e58eaff9ea6b65d7a7a75b2bd437b3dfd1c9407f3d",
+"jugadores": 10
+},
+"158": {
+"antes": "c11a3f58830bc50bb307e9e6e5d098881fc9a13ee24e80744199bcf59b9053b0",
+"despues": "9baa029681119911b6879975684fc5f00d5829b6c248322ade23b1807da16a90",
+"jugadores": 15
+},
+"159": {
+"antes": "b0319e07e486f84fc10dbf0c446cfea35b5a28269c95b65016423283d1ea567b",
+"despues": "30ed523de2d257a4d1cb31ed14e1486db068dc549b9e2828cca7836083a60245",
+"jugadores": 13
+},
+"160": {
+"antes": "6bc658917bba163201c805b9261de94213847106570a05d1bbd71967facf8218",
+"despues": "4964450325ed0ae3661cdf0d5685f059cd584d3921f1adf3bdf83287ebe685d9",
+"jugadores": 6
+},
+"161": {
+"antes": "e5627af826635d4896d5f65d833769cbda5184b57af18bfd08cefb40c41f0940",
+"despues": "973c547d5965242504dbbb157cc8ad03c24e89f7748fa574ced67d931bd7eb60",
+"jugadores": 12
+},
+"162": {
+"antes": "74fc5aea3512253c2d3a24c587360443d9ed862906865f7f323c7e2c0641e2bc",
+"despues": "6dda859e8a5d5ea9517500631a8084d86393386f012e2a9ba0ef00db8ed41cc4",
+"jugadores": 12
+},
+"163": {
+"antes": "965cda438d64fbaeb06e1faee035aee90a4fef69b93de5a19a587f6bc15de582",
+"despues": "def5281f9329f5412fab04547765421d4fe6f84aef3a8471716afd2e5cea3a04",
+"jugadores": 12
+},
+"164": {
+"antes": "448b53369e24efda4904fcf0b153663c40593dfa70d52c3ebc95fd50ff9f6bf1",
+"despues": "f3e6c7b789772622caef057025e29b48736507ced8a897d24f5e3b52b7ba69bf",
+"jugadores": 11
+},
+"165": {
+"antes": "cdc2b417bb142ab0e3c590c4b0aaa8ae138a4380efa2e696b7d46b2d4b3bc035",
+"despues": "8ecbd99056d746bc84a02df30116dc8fd4d43724fba8a33b301dadfa2b102d7e",
+"jugadores": 11
+},
+"166": {
+"antes": "32bf72e2738bcac28819b01cb4faf3125213bfb077f58656b2783859af7cf5a2",
+"despues": "fe21e1aa9ae78db7b9697d95de41a1d469bbb37ecf5e961356d5b2ceb7dff4ea",
+"jugadores": 10
+},
+"167": {
+"antes": "8ed9334aa154a948e23296a8cf47ffdf971f02557a1c78801281ec5c761e9c45",
+"despues": "006d0312d151f727c02083323bd8261fc774e10b7b6c105684a8beec4f4ae334",
+"jugadores": 8
+},
+"168": {
+"antes": "369f5e275c0def96ef75bf42b1317c019c7c4c590f8782dda5c62b85004045f7",
+"despues": "5ee15ffe61104c177328a20bb69147d9038ba696cc3ffbe2ea7e1212b145c1e9",
+"jugadores": 12
+},
+"169": {
+"antes": "61dc4eb6d0ece9bc150eda37e999f05fca46b51d5e131e5be151aefa66dcf068",
+"despues": "463bb7ff4229928ca51553bf9d76226327b09ec2d7abec23d67dd525a70ae996",
+"jugadores": 9
+},
+"170": {
+"antes": "b093e7985d00c472294ed53b015af80ac143de03953f784e31ac085615112850",
+"despues": "ad854b160848f3634daea551d536620080165d05a40c36d048f11e1c80281739",
+"jugadores": 9
+},
+"171": {
+"antes": "608370aa27681ee73c641ff8e9ba0e4b994df0eb51d16bc4e8b164f3b6568c27",
+"despues": "07f7567068b430c3e795f82329c434c4d2d23e2a163d3806af1899fdc11e0d06",
+"jugadores": 13
+},
+"172": {
+"antes": "95e9efba1fabe572bd8e2603affc52b162d8d31b57bb4757d3cd64b33a78a0f8",
+"despues": "fb9e6d7e9ac139e056407a96b517c082f89552611454448dff9edf2c4f637b98",
+"jugadores": 8
+},
+"173": {
+"antes": "e73d0b621225451facbbbe0f424fa8b30697e6104d88e43b70f92d62c6d79d46",
+"despues": "440ce6f686dec8d84d83ff78b53cd40a3d3595eb468b316e6065bc8b2e72673c",
+"jugadores": 11
+},
+"174": {
+"antes": "23378002fafff28b4ab65e9c0ca5e8c475782356eae94227d01d4a5a0b1f83ab",
+"despues": "5d4f379494c831fb5760f2520a10ba81f5f7cd66c00f659fdf9f97692dcc5399",
+"jugadores": 10
+},
+"175": {
+"antes": "803a77bbbbce940d2675fd59cff23eee311b3ec2d3cfb9dcb790088283f613c2",
+"despues": "11f3c4e664486efcc8d126fb2017555d88e128a7dba93971ca6d2c9c718d7b46",
+"jugadores": 18
+},
+"176": {
+"antes": "7a7dfd658ef7b50386e217432d479f797da8b0b1debddff40627ac4e38686e9f",
+"despues": "187a27b8308c3798c8af27eb49448204b1f5ca56a0746b147812123c2e9ddc42",
+"jugadores": 15
+},
+"177": {
+"antes": "3dea3f5db9417252a6dd17969af4963c6cbc7ac7cd0d15d2e15614dd28e98386",
+"despues": "2bf178cc199e2a02117daca584050d62eab124e91057da3e8e764421f7af2af5",
+"jugadores": 10
+},
+"178": {
+"antes": "7b7634d4591b0d4958f098201cfe020e93b45843f51f4198699f0524ce4d7ecf",
+"despues": "c988c277867f65d69f4e22df50cf178cf88db94d3f224901cbbf7a6cf58ba291",
+"jugadores": 6
+},
+"179": {
+"antes": "1e2785e5f6c295e9f18921c16e3945b1c27c7d0bc4a1c7a6680fa6dc38c81281",
+"despues": "47f4c23d065ad7a599f31c5822a929a3d3942c1746bfcce688a85c57fd67a5ee",
+"jugadores": 16
+},
+"180": {
+"antes": "4fed7c0d7885bcc1f292151872f55f10d477bec3da2e4cbddfb21d1b4163e90e",
+"despues": "5eea761a5a2612aff05e073bd3cb2799d0dd52446917567e5d8978274f20f526",
+"jugadores": 9
+},
+"181": {
+"antes": "c433ce2f7b3ee9e1165ae4c2d558dd6ddeadfd2a98ec6b37418fd9a7734bb16b",
+"despues": "60ad934b6035ef3403dfc45fea7fa9fb5884e0fff95805e98a21219cd93c97aa",
+"jugadores": 16
+},
+"182": {
+"antes": "dd6de621207c193c427e66193796f28dc3d9ba4e4c8b584511fed8d00d990250",
+"despues": "dc13aa68e20278e34ba2bd4c089a0743fb4a4fcb805aaf9243dfc0e63d741909",
+"jugadores": 14
+},
+"183": {
+"antes": "ea260c97e6e46e5c13ddf721e4e06deb44ef2e13d9d4a21013bfb9c69efde2fb",
+"despues": "ebd86054127e2268a41c7b85600d70b13c5936f3126d5894a54fac3393fdeba6",
+"jugadores": 9
+},
+"184": {
+"antes": "0ac488acb2ef53b2a566e4d08e5918dac2ab5695f1851e1eb63728043be94586",
+"despues": "f745867f35a9d5c8524e34da9d56e7196075129a65d4b0ad9198de8c0e4c4c2b",
+"jugadores": 8
+},
+"185": {
+"antes": "be387dde18a236bd8cae18cf9411bc2e32728ff0cb5a27d82b012dcc35e582e3",
+"despues": "524e42ab3088bbd1f1a56189110804c4509cdec417cc4666927c899da6dcb40e",
+"jugadores": 9
+},
+"186": {
+"antes": "78e201cbdc3f813da61e0ba75447604200700c5598b26cb3a4f4e84e63561a29",
+"despues": "17b94ad531b3dc00912df9afbbd8626a5c542ab58264fc1e9a204056731227b2",
+"jugadores": 20
+},
+"187": {
+"antes": "f031c0750d567ec9d63ba3d022e054c41e649c50cc32adccb0a8ec064d17c62a",
+"despues": "45a77259474618864033e7b3ac786b478fe73d95d11f66fba176ff19a9c8c1b4",
+"jugadores": 12
+},
+"188": {
+"antes": "caaf29ad202464584dfa944d439d10b1a7550589208f9c63caaafb651261d867",
+"despues": "80e3af0fcfa0370ffbf1cfc3998a8d7648fb9b9838571342956099a8e7636400",
+"jugadores": 13
+},
+"189": {
+"antes": "68a4dad36bcab9e483a58fb4673f3a593e12c4cef2b2395e98533f78252220ef",
+"despues": "40d9d9d6997ce21da15ec0c842e1a3d45a0cdfa59da16493e06eaa57d0fdb0c4",
+"jugadores": 11
+},
+"190": {
+"antes": "668f42c5ca48ae8d1951090865c4550199b10514e51d2af44258a83d48e054c0",
+"despues": "794e6c4ecaca282a804bde7681e6786c944f73cb6120863d6cd482d03435973b",
+"jugadores": 12
+},
+"191": {
+"antes": "f99014faff658ee04ebfdd38bb99b2542fe9ad8cab91559fa8b4ab61cca031ac",
+"despues": "0b42cb87483216dad5d2b58117d335ff42268622d19c37ecf5a5a5f93f8a3c3a",
+"jugadores": 9
+},
+"192": {
+"antes": "99f9481a9bab60c8a2f232cea05a05a0f39cf409cfa1b56f9180922d198c8342",
+"despues": "e34866f5a301b63808e64e023ab183bf171a357ebd1306772fe610734bbabbf2",
+"jugadores": 18
+},
+"193": {
+"antes": "593f8fba67ab88066b072a39a04ac36a32d5f59f95521af6efb8081512f33110",
+"despues": "1c89d8d79a1dae7a1c9988ef9c23e1d9248139a7dcf41bf43b3d1974fe4d6a85",
+"jugadores": 7
+},
+"194": {
+"antes": "cd8200f6fe59c0630efcb8f83ad8e75b63c41d8a1158cfa0bc62908fcd9128bb",
+"despues": "0eb114fa555ddddeed07973f1eddeccb1e3341a6708b2520e7e5f63654a02ba0",
+"jugadores": 12
+},
+"195": {
+"antes": "4ace579a9ca19cf65ca752d81c28c696b44fa8ef032605fd14f065702495c5d3",
+"despues": "ff8004fcacf1c434f50a4a574d438bb57b6032c74b0121dd744f5bc38b67062a",
+"jugadores": 14
+},
+"196": {
+"antes": "55e807861cc40ad08a5bc9a9a18939e002eed857338e2ad96c3f9592c803ccc6",
+"despues": "6088ada7a2a25381518b8b70bd39b1891c39c09892926b55bd6da3d569108201",
+"jugadores": 7
+},
+"197": {
+"antes": "1bd8a7e0d6a5eac5e5ee81d60c941896b5bc4bdc5c12da0105c9bd1f0e439f0b",
+"despues": "8b34ae14e88dad3d9262158576758f72209144a193a2e56b1871db392de46080",
+"jugadores": 13
+},
+"198": {
+"antes": "a2a1d30970eedaeaa101cad4d9a6ab61e8d57035e20316b6010b662c8748de93",
+"despues": "9504500810db6c4257e3539ff87d4f6359f116c756a2bff4f5fcde20e86bbd33",
+"jugadores": 10
+},
+"199": {
+"antes": "14d53a4661c3e7b8c1d460f6c6b9c5b9e89ecd049adcf0fb33952b678a9206ce",
+"despues": "95ef57d0358c975aaf7e7e09350bb6395f9d2b3adaab5dc4377e2efe61c00e13",
+"jugadores": 14
+},
+"200": {
+"antes": "de833c8cee96c8dd6a38d0936408b5a3389f38866260a850934d43f14d06ffa7",
+"despues": "362ad1eebf8dbd67c6b9c44001c479667f74c8fbe915aafc3a7c8b3c8f0a83dd",
+"jugadores": 15
+},
+"201": {
+"antes": "8e79256c75054579538f4fa2747b7f2be486c5228ba498cc6435f07b2d2e87fa",
+"despues": "4b5b793e78860f4bcc9ac89871ba2d5c29cc639110b335b968a52b9b6f91d2dc",
+"jugadores": 11
+},
+"202": {
+"antes": "2a5955988127a8e50f43aeabad6985cfddc35134ea0f9bf785da1bb4cb192537",
+"despues": "0fde06a6570aa2f0b141757adc3eb5d99c034b7c1ec8c52f5dea80e50c6be207",
+"jugadores": 12
+},
+"203": {
+"antes": "8ce49b935daba2902574d286b9d5b109a68414eadbaca0bb9002238865e7f063",
+"despues": "51c17db752a04effa0eb71bc9298b72789bb078f0854e736769b11b231e92bee",
+"jugadores": 13
+},
+"204": {
+"antes": "b6597b82435c845a53c64e47c75a4f6eca63e2aaab8d14a9b8c774c5ed4e4b6a",
+"despues": "20f89f1b28146590c6c87aa26b078aed3e402395145847c01421e8ef47ea0f89",
+"jugadores": 19
+},
+"205": {
+"antes": "d44a4c6751d54fa465a0f3fa1596002ee5fba2b1fff6cb2ee9e4305f72b037e0",
+"despues": "a65a7ed6158e8626ee69f9bf5d8645c912f13c8ad59b8c74013795fe2083b5bf",
+"jugadores": 17
+},
+"206": {
+"antes": "24f84aebe343b2c495ffccceab2f1386f4732a1c87aab8026741616e61d5bcf5",
+"despues": "5729e17ce2afe64001e334467d5e14e91f967bf1f35222da617ec903ba3690ad",
+"jugadores": 12
+},
+"207": {
+"antes": "b36cde7c9a54fc3af1fc98249adb9a132696e72c6c82589fc991fba29ff6ee05",
+"despues": "4e6354a37121d7c932758223f4782e37012fe4b8f2ea738eea288016ac383aa8",
+"jugadores": 19
+},
+"208": {
+"antes": "a53bfefb934cb766791979651942fffa90af9cbc2e5d109e88a7c1ea58975a56",
+"despues": "da30366e2ca3715f7506582be432a88a690ab2747b5221068583b1027b95a2c3",
+"jugadores": 6
+},
+"209": {
+"antes": "ebcbac580018888c903b0ea6a35da19acedd86db63e3a5deb7cd85d0fc6209b0",
+"despues": "6835ae2a9afccf924e960da9d27443326d4302c6afce4e70e0787c3537a8b2c8",
+"jugadores": 11
+},
+"210": {
+"antes": "42cae93d1da0f5d20d79d4c2bf2cb48bc4d6ed3df0c8dac2714f39b3d711a720",
+"despues": "d19ce0568b7a8bd19d817c2d9ce0073f6a9dea25b017fa6b734cd7886581f851",
+"jugadores": 12
+},
+"211": {
+"antes": "c5112bae9ef5daa97ad618455953da0559471303f19321d6de17eb71475c077e",
+"despues": "a457a0f41ca1eb2966d27f99fcf0be5eb61f00a86a330aa5c5f41c5b2d539378",
+"jugadores": 14
+},
+"212": {
+"antes": "591e23d533a2c6300c92904864106d0add0c62d91adccf3915643751e342d3c2",
+"despues": "d940d89def321ece418d6e2ec42cf4a767ea14433431364ca37520a7a5e8a630",
+"jugadores": 13
+},
+"213": {
+"antes": "a05a1c36d736e07efc9e7adca9f473c9d0981dd9e5effe99482c0c0ac0d32d25",
+"despues": "227621b1650a0471795d55838a071ed7eba7d8b8f1218202c8fb582e3fe550d8",
+"jugadores": 14
+},
+"214": {
+"antes": "479d2faa9d19013723682fea65f39ce5be1f41bd2a27e93f47f81a57fd0a4911",
+"despues": "0a18ffd20959752aaf13fdf1ea2cfc72ffcda270dde617d3177d361c809d872a",
+"jugadores": 11
+},
+"215": {
+"antes": "72e17faffe753ab13a183e59b28607fd00fe966b4bb222c535e616b64b34b5de",
+"despues": "e89fe72c5f0c7daead025e327d6b2eb17959374960657ab66374d056004821ad",
+"jugadores": 4
+},
+"216": {
+"antes": "1d7b72b9d3b59842173510fb64206ff94f40c33b629995981b114167bc2e1490",
+"despues": "46cd253a1f49a32b8e57f6c2ba0be889e4b922359194dba3e15fd2e918847cac",
+"jugadores": 16
+},
+"217": {
+"antes": "7b11c82ffcef18579bba25d357b9237b85ede3febcbbc354b9ac34b635acf887",
+"despues": "886fa9d7d20f95f937f11a8d122523780993564b16a355bbb1bd563ea9064786",
+"jugadores": 14
+},
+"218": {
+"antes": "d8255d9470e19f9621a535543826af1892c74472964693e161f715891d85c739",
+"despues": "d971d651ecb55c4a799012c582db25f4fbc3e90830d7b4bcf337745f363e725c",
+"jugadores": 16
+},
+"219": {
+"antes": "ca86f66ea6cc5ddcd7dbee3e8b7098cf40e961e0ff3c5853c1ae2507fb887609",
+"despues": "7132df3b3b24b97966917c1740e84dffb965a0db1e542ae2eb5e6d941190ba5d",
+"jugadores": 17
+},
+"220": {
+"antes": "1c075e2a675a153676c58b26cdaa1a8003df9e8cab8ede46abb5ab447d1c282e",
+"despues": "93a4894677985e1cc655f05ceab1fabd93efd4c8b6c2446c9fbb17d8991b6d3a",
+"jugadores": 16
+},
+"221": {
+"antes": "a333aa701b78bc9bfdc38e8f5c2ab6099e2ad874a176effddc8347d6dff67210",
+"despues": "66cc84e6951ba1e704eda3d7ab457747b3f77a704b3d9b2e07d66822b1fb4889",
+"jugadores": 10
+},
+"222": {
+"antes": "049bfaee6f9ecbac442a6899fa2dc067378a8279b37f9b2b9615887ab24f0ebd",
+"despues": "1865fea6ca51ef62177b109be476fde9c78f562fec25f50490a89d111eb2eaf3",
+"jugadores": 11
+},
+"223": {
+"antes": "a14039bbba709043319de5e15786a4d3ba92c27de64525eba9c2ed1c50ee168f",
+"despues": "39be3310ca2c5d12c8a21fed1ca8789c138a5cc447c16f20bbab0a164fe5813c",
+"jugadores": 10
+},
+"224": {
+"antes": "05a9d08a25d03a7d678589d92042a39e04c1e9b8d6144622ad0c949cf0b62f79",
+"despues": "9f4d0d51761d5c2ade6b6ae198b681d1a22106114edb9957e4b5c01c2b4c79ec",
+"jugadores": 7
+},
+"225": {
+"antes": "d38b288217aa871d86aab296d8d942f98f7976d4db04fc5ef2b66c925034b9cb",
+"despues": "a61f1c5f39e57cc0bf53784803f773541fda289ad8269f93bd25fa3a56175512",
+"jugadores": 9
+},
+"226": {
+"antes": "09d2adcea3343b3357446f113dbc930fa39416fdd01773a4ffbbf38ad7ce78b4",
+"despues": "09090f90aef0d43f3ebddb2d535b60ce56e85a0f0f13c01123b6bad288019098",
+"jugadores": 12
+},
+"227": {
+"antes": "c86c0f11b25c635d490dfa11e709c6187f0ba21829137c7743860c34d86f23c1",
+"despues": "a571d954b8c26b524dce4691dba77e47dbc7c4398f0d1b7dfec53cb1460eb2a3",
+"jugadores": 14
+},
+"228": {
+"antes": "71c89e9c56907badb094c69acdf36585b2a055c4a369db1dc56515b94b31566a",
+"despues": "ad28324445913d12135f9dd81a66c4a5ff6fc3577fe4731ada2800f5f561c3fd",
+"jugadores": 12
+},
+"229": {
+"antes": "87d80e385035b1e978d2f613e9037a349fe358a2c357bae5e829fed545ba6f1a",
+"despues": "3c8fe4524c4fff0c868c83c9f427096b969ad2569833ae396b9457162962574c",
+"jugadores": 14
+},
+"230": {
+"antes": "c8f126812bc0f092a947e5a3d3d4e1e2bb379627077ed09bcf65d75f78226c64",
+"despues": "c17cf9f7ad2872c8753580f43e2deb489e4c4e937b0c72b8843ee3aa6eeb02d6",
+"jugadores": 14
+},
+"231": {
+"antes": "21dc0ba3898b8cecbfef6320cc5e3601751b33763ce07cf393b32eec87504fcc",
+"despues": "10e7cb32f77246daf6cf98cc991c4afc143d1552c6a32fedeb0330393979436f",
+"jugadores": 21
+},
+"232": {
+"antes": "d0223c08d5569f3fc0af275dfad9258bc83735ff5279fc67daea129a712ae891",
+"despues": "7e0c44392ab842383981cdd392de41ffbf5085c3b2e5fa3ecb573c21af118327",
+"jugadores": 17
+},
+"233": {
+"antes": "8d813cd0bccf2c6576c8f20c4dbd2fede24e2076c371669a69bbc4eeb2fe86c0",
+"despues": "b650efb711015e6199ddfdc3ec06cc4cfb0fb8fe3428946b3aef982aa183d6a9",
+"jugadores": 13
+},
+"234": {
+"antes": "7d8af3c6412481aee09b7eb2790f6767a5ff031d85b5439bdb0b767373fed1bb",
+"despues": "5e9de4547e30a2cd01e2467896bc1c15974759955a04775497ceeab66dfc29d2",
+"jugadores": 10
+},
+"235": {
+"antes": "a1e8fb94557fc1f1d5ec72116ad673f2aaedb80bb4ce910a2da1681b3fbde5f3",
+"despues": "9a0a6832e2925c998ed6b8f472dd55996d581e256b7d6422e6afb59048f4df49",
+"jugadores": 19
+},
+"236": {
+"antes": "b7229cdee42862b4e61b1d261b4c21725b1b694144399485dce93c72e2149f9f",
+"despues": "6bdc1ff5cc7fa70e59f772addf3a6f9702c0a52ec1e8315eb8358808faab6917",
+"jugadores": 10
+},
+"237": {
+"antes": "a1b81e99216ecd2144c16215118ab800b2892008ff92e9ce7526900ae46ad636",
+"despues": "a2784111136908a1b9f35d6523833642a787fc64d7f26f0860022aa887c0b51a",
+"jugadores": 14
+},
+"238": {
+"antes": "da2270ad7015f7b6c9a62e91fb9daeb041bcee730d3ef09bef431f3c01265739",
+"despues": "254515d53bb9259f2904c1f85392dfb1389456469a25fe3f95f2f351acd4594f",
+"jugadores": 13
+},
+"239": {
+"antes": "41a42f367932abe6cc43310012b78a18369d52cabe14eb1a92fc7ddb2a261304",
+"despues": "c55b3b90aeb610fca31afe6c32fb93dcc4353845dcd5b7d498adffb08abcdf4b",
+"jugadores": 12
+},
+"240": {
+"antes": "61ab22f01ee85f3efdcbb468ca1b29920f22f80ce9fc16431a8e8979c8aea44b",
+"despues": "4c8f26e97ee057c7cf9fe4d0a61c7b821bfbf9a35876579fc523d4262ee51472",
+"jugadores": 8
+},
+"241": {
+"antes": "1625a044e2f6c278bb2f312cb5ed27d2d41541c0b0e06580d43ebb1e1771d4b9",
+"despues": "20ce62f8700f273af58213369e1afa44d849c7ee048469b9466113a65bc8a62e",
+"jugadores": 10
+},
+"242": {
+"antes": "ec8846e7ccbd41451e071bb2ee62d4bc425918aeb0cbb19b8d8c6dd12867ff18",
+"despues": "a189aceac2275b463e21285c2d56669b8cc03a90c8a2821e8615ea54d382ad9e",
+"jugadores": 8
+},
+"243": {
+"antes": "0791ef21fe11655c503f24f8f0bcf7f076af5466d80314034f727a0cc878f4b2",
+"despues": "7e52173dedd23d218a13712dade37a0f4177b06e78748c9836d6343989d36699",
+"jugadores": 15
+},
+"244": {
+"antes": "d1c642faaf404f420b8364d689433be35f0ce4a5b96d68d5ee4a01cd199936a0",
+"despues": "bb763b7c67f3442b220cecc64261ad5adcf5fd63310aa66fe10d77c1d4fbea76",
+"jugadores": 9
+},
+"245": {
+"antes": "d6c9b3328c7214491f6757a1a8139142180a7d2e486c7c7fa5c3f52997243481",
+"despues": "adacc65b23aa9c651c100de65d32912fb6618e3464866b2cf1143aedc3feb451",
+"jugadores": 23
+},
+"246": {
+"antes": "a0f0b084bd9cb68dc57a14c70acab890941ab947dd5564dc77694d2447fbef2b",
+"despues": "9158dc3c616bf6ceaffc37063bda8d24a24675fa00c4d528877a8123dda20475",
+"jugadores": 14
+},
+"247": {
+"antes": "149e7466efe2e3d745a1dd2fbc5c219627b5afe74c40515df7314f36740ac78e",
+"despues": "37ae1416d45ea8f7c8854775cd3b984b0fdc2d168822486d80b964f8e1b1a403",
+"jugadores": 11
+},
+"248": {
+"antes": "c92c145786bd9b743a7ffefbab9685f910def19dc9aef0a29afbf6a12f050315",
+"despues": "934555514388062d6a80f53f61cb1033f8c51e506691714a3b42c8aafef83c49",
+"jugadores": 7
+},
+"249": {
+"antes": "dcb888eadb102fed608ba85a2bedc66c0d4a4c1487e83a370d2128eea72657f6",
+"despues": "9f88bd444cf376f4e0e4395cf88b14f1b244195554ada2696e5acb692b1e1786",
+"jugadores": 10
+},
+"250": {
+"antes": "ee0b1fb9657fc4ccd7bf2b88f57a0469f7e6814837d679849a7e9e8957b95775",
+"despues": "683a76aa304654280d8748ecb2ee124219d63e4959fb8ecfe7aa10d3dca9be01",
+"jugadores": 7
+},
+"251": {
+"antes": "f50cfa05d9cfcd2cae0784bd505002df18f19f53884d3767d07acbbcd197e6ad",
+"despues": "0016d2e19479918dcf0eee9f85791ebd1a04666ca18f353e1208b9b11a38606a",
+"jugadores": 16
+},
+"252": {
+"antes": "98dee4565dda270333e8bcd3496b3fbbba36fc7945b4253eed1f410d5fbccdf7",
+"despues": "006433ecdbad3897652bb0ddff0bbac1e4b98501db3c31377dd56307bac8a6d6",
+"jugadores": 13
+},
+"253": {
+"antes": "776266d43b79aa91d42bb9fdbeca1fec622a00644e473c32845f39cd5d4b8f2a",
+"despues": "294a5e6364adad7d03413b192f14cc63e489e4911c33cf2321ee8ea8f897c8e2",
+"jugadores": 14
+},
+"254": {
+"antes": "b0afabf853f8be1ee0579b411edeafb0b0814aa966f734ec77df2f6ddb66f414",
+"despues": "c0fe35a5ecf230b444ddf8daf5d894692b08978623aec9b66975380b54a6a46d",
+"jugadores": 10
+},
+"255": {
+"antes": "d85943ce666fd31f285e4677444f6bd32c226eb2048db9776078a73669d0d719",
+"despues": "4db8194b8b7984b5d03cb3c5940a3dd9ac80edc7f69b3f0a93fc761d9d3c70dd",
+"jugadores": 13
+},
+"256": {
+"antes": "fc15f82f4322686b54250f954cce8fea49cdb3ad9efa3729281285ca77bcdd36",
+"despues": "c1f944861dd3eb2ac9c2f58361fabc4c7521da908f25b6c6d355ea684d1fc77d",
+"jugadores": 7
+},
+"257": {
+"antes": "0796665f15be854c3956011ddc036f6ba868e5be101d058df5967bf21eec5de7",
+"despues": "d899002e5b8592a54e4ef80c23b4792156f60f5015231042f708910e65161e63",
+"jugadores": 15
+},
+"258": {
+"antes": "58ae4edfbffc363595fe46254d7b6061fd33d34def3e41680696da841cc3048a",
+"despues": "49bf1fd5991625c4f8fe0d51ec9a4f2f801c87c033da427133af16bdb686a437",
+"jugadores": 10
+},
+"259": {
+"antes": "be3537e9e6d124bb2b5dd64d5039a3d803939fd510ab85a551e4f80f90f41974",
+"despues": "0a7d4356bad2769a27041188d8663be93553978a15717c05f8bfc953c913304f",
+"jugadores": 14
+},
+"260": {
+"antes": "d998ddfb67f0c47efd459a9d9f171d8c195b8a0ee6bb37789222157c42449e52",
+"despues": "19dff83cecf08e7af30ef1d2faa9012b235d6f4f3f0e94d5c7b7ce7e65af44f1",
+"jugadores": 21
+},
+"261": {
+"antes": "b2aba288c4376cbff4766530b51dcf54c1dd39bc5bd0ec8c5348f77980bd11b6",
+"despues": "b754a159e35fa45ac7b6342228350921bb8720835fff77fcb822a6a06a0b6dbb",
+"jugadores": 12
+},
+"262": {
+"antes": "5b8c032fe33e2eca2481bc9bae1792374f763e7ad5c56b92704e3a0b3cfc178c",
+"despues": "f46eca6e781d429fa300c50da8a690bca54157d45849e0bb9c3f796591cc7496",
+"jugadores": 12
+},
+"263": {
+"antes": "2fa06b6be84243eccd2f8623d362de1f2d9a88f8507efb1c1245ecb4c1a80199",
+"despues": "2864402962ac14a971dae2cebf06f81203b41e4d423b6651e917e5ce676a400c",
+"jugadores": 7
+},
+"264": {
+"antes": "c14eeebc70975a1335d30f62d73b88923a8e47f1fd797762ffe19ae6f0a9b346",
+"despues": "f765726e2b88a2a4bcc124cc111cda74ace05103cfe9f1c882dad7817dd4f2d4",
+"jugadores": 14
+},
+"265": {
+"antes": "1e792b2ff8a235c4836922a1cf7f61d0ad2a39bcda7bd5129f5c431d14b186d0",
+"despues": "83370773cf1456fcfe0c1e19d7fede88d2eda376fd3d92cc88b121fb8879fdea",
+"jugadores": 10
+},
+"266": {
+"antes": "584cf95bb5f81fdbbdfd5ca8725b9673179b29a583b0a5f2030f40997c56e06e",
+"despues": "92dce671669ced025f05acdcc8fa1f971792779110b98992fde71da3a38b41a1",
+"jugadores": 18
+},
+"267": {
+"antes": "ff985e0d5a6589be658a934c043340e1204338de26b47a4840721f31586e3932",
+"despues": "feeb3c78653c018c04786389851e08c731122d29c09753ca00b89beb25841558",
+"jugadores": 17
+},
+"268": {
+"antes": "d131999a7ebd7552d4cddf26a77d36ad26bebdcbd8db0f3aed3045bb7109fd4b",
+"despues": "911bb6ba6df3ab90a1ed237efb8a370e0f75535ed58ab6cfdaea869bb49eff99",
+"jugadores": 12
+},
+"269": {
+"antes": "383b4fe738b99189c49eb5a9b96c0040696f940e726eddd0c07c5537dbd4f7a6",
+"despues": "a2397fcf34a50d9c49eb670fcf53cd15cf962ec9650173a67fbcee45ef4608a2",
+"jugadores": 7
+},
+"270": {
+"antes": "66710c2c52ba4a6bef6f65bf54a4f124f2aac66814ee93f3ac5df896f323b2d8",
+"despues": "df582c31f4b6f754f3ad2b9d5581cc53b037dffb4cd983522c405002c3c19c6a",
+"jugadores": 9
+},
+"271": {
+"antes": "9981bfab8a3eb0d2096e0db9333304e6c314d2f43f350d799a0f0f03f6783237",
+"despues": "1111986bba2aaddff6a5da8d9570e0c824254edd515f5ee52b1aa9221c631005",
+"jugadores": 12
+},
+"272": {
+"antes": "efa50ad8a25bec1fb68efda1e0221f1c09c18294c262750c6494422321b71ea8",
+"despues": "357f7cfd1b276318919c335a83ae3e6d4a7b58fe0d54d6d10b6b644f3e7d1fb1",
+"jugadores": 10
+},
+"273": {
+"antes": "f1bac29901a3416c3f006e4a1bc4576d7a8d29cccce0d5a2ddb0fb3bbba2faa7",
+"despues": "b840df67f2029c77f7147ba4bd52c4ded6160e379ff37b71c7b939d355359fb4",
+"jugadores": 14
+},
+"274": {
+"antes": "b626e7a4895df8e6898691cd6d12f1ecae9d849a1cca7a644a3a6ae7bb94ef1f",
+"despues": "5afd24546342e3382ebad870176bf5b6b0eeb145127fedadd6c7f786a0a60e8f",
+"jugadores": 16
+},
+"275": {
+"antes": "da8313de46b986e52b1270e0b8b49b43d8d04868fdfe822aa81d4d9fa8833328",
+"despues": "bfb1ec8adbf65a4f9cc6c9523e4987e67319c8e3f67463bdab1f8fd1c21a316a",
+"jugadores": 11
+},
+"276": {
+"antes": "bb1ad159e786c194d554831e36cf19eb2a959586f70e51d465c68e0fc80a8a08",
+"despues": "19c09c34aaea4ca856095aa0823aad66f5e8aa922a6402c67b27ceb72a6102e1",
+"jugadores": 16
+},
+"277": {
+"antes": "8c19f9ffbd24abbfc9a4d1d7d81d7f65e310742e0c770ddb5a1b5406a3068502",
+"despues": "252eaf601818b5cb5aa589a49918b740e4154a7df9c4735555f5b52a6831a107",
+"jugadores": 12
+},
+"278": {
+"antes": "bafda7bf6283adc17bed670aebbc7ec35f5f64680ca7d75e942786b597d99d3e",
+"despues": "e8f9e1721bc660dd38fa33a5774b661b13da95aad7098edf071660584f9e7816",
+"jugadores": 10
+},
+"279": {
+"antes": "793f51069259e0e15f1485daf395ec29b5c372cb38624fe4f81b467fec9e57a0",
+"despues": "ca8eddcc01430161d845f394d11dbade68950b1874ae31841194c3e07ef2aa18",
+"jugadores": 14
+},
+"280": {
+"antes": "837674001988f14f95b9d0099278d826105d3603a8c78dfd5bf17d1b78045dfe",
+"despues": "1a6fbd6fb9cdbf389795be1a500bf2085fe44d4247b7089ecdf5fdbfa9c0c836",
+"jugadores": 13
+},
+"281": {
+"antes": "c8e6ce83593fae05600252f9d7518573131e7675e227a9c8046d0660cfa4a04b",
+"despues": "ff4491861b0bbbe0e56bf9d1d1eaafe50d61d4feae1a18080a6d00f1f48d49d6",
+"jugadores": 9
+},
+"282": {
+"antes": "16d45886a631359971e705541cb43a7f22a2d7ea5166f59b50a8c2b6ec23230b",
+"despues": "43cc5294c896abef64dc11e6d621b749bf38bab0564c629b8cd01fafc0cac8d7",
+"jugadores": 10
+},
+"283": {
+"antes": "6008eb82f019a99dd6a78c15d1de8e690ab8f11da31af5c00c9ea49c59295692",
+"despues": "0ac59836e8d611f55486354e208a08afada58e7ed46defe467dff53755f7ec5c",
+"jugadores": 13
+},
+"284": {
+"antes": "d138ef5516d25bd3a4aae67e26642851bfb22a75212a1e8c6cec8cbe26faeef6",
+"despues": "b2ce5dac7f817da4904edd4ab2869d3275c6ce390936f3e435266967cbdecaf4",
+"jugadores": 4
+},
+"285": {
+"antes": "54fd7e39f8ed8dba0235d68744f0be8b81e7f5baeb894ca8609c908364f19355",
+"despues": "60666469b73d7690d1d22a98433adf1a7feefa5ee576a399295e606281d98131",
+"jugadores": 19
+},
+"286": {
+"antes": "68d6dfde10b99e3ad2bd31265fbc07b8de45a69c57a6f3a7e3986932389c55b9",
+"despues": "f59974018b9ccf7d38e75b5bf249a28278c4bc44c78339f865a485e86004a55b",
+"jugadores": 11
+},
+"287": {
+"antes": "fb5e99b5d6b739c6793c9014b5a19c2bffec4d07a613131abc94efe22fff8499",
+"despues": "35c555ab021dd6f7b5473cdbb8e1cb2a5563158f349f02edae03a5cde3c429f9",
+"jugadores": 13
+},
+"288": {
+"antes": "9aefb98342423a76ad2aaab0829a8ae88229c397109b5d760cccbe9f6ef77a82",
+"despues": "86826ed39c6806be2215920a63803aa7bb79216f3250723c3f3be794d0204897",
+"jugadores": 5
+},
+"289": {
+"antes": "bc64f31c25ac3500a2883bede26f8634d1565635a719157436a8df48b9849f64",
+"despues": "c2333122b7d09fa997bc6332a00c357b388fffc25e4b7049265faffd7e512658",
+"jugadores": 10
+},
+"290": {
+"antes": "ca9f65cd5fdfc7d18226e9db700ee5c3cc885fc92f5bc0c10b904064b99f97b9",
+"despues": "b6385b5804d4d0dabb0408053e1c7cab4f678ab67847951d4dd6cf7bfdf0b0e7",
+"jugadores": 14
+},
+"291": {
+"antes": "b0b293f64e6b4cb25553b734216480741444441675d988d1164b04850481052f",
+"despues": "1adfb6f6a65669b47168967dbc69b60690ff84e558f6205da68969ee8a4625b6",
+"jugadores": 11
+},
+"292": {
+"antes": "c3131c3dd763da3f2860f3b56e4c0bb56e1c129422cfd92ba2b5b310a1da404d",
+"despues": "b99675a4678755fb5a596334a8abc4d2b7b4c672dfad3cac10d441a1b2001294",
+"jugadores": 18
+},
+"293": {
+"antes": "a3894fa5be72451ed5f6a9334d3f403c6d120cc968beb899abb217298be5867b",
+"despues": "3250acc284ede514ce2be8007f2101e4179f9192f132589038fc10d3028d3e80",
+"jugadores": 15
+},
+"294": {
+"antes": "49e30b7bc4c030a75d66f3a05d96d566d3085d3f9bc62ddd6c59bde89dbc8774",
+"despues": "f56b6ea05587745e6f8ae5d15f3da59bc3cb55b71f4882a169ac1fdeb9bb322e",
+"jugadores": 8
+},
+"295": {
+"antes": "1f6f88bb56e2eb86a49429985e18fa1eec91184e81fcf064d759dc01e3f52e5c",
+"despues": "0fe4ffd7cbea710b28aec7db6decca62eb4491745b0284d41ba4ca35d34cd205",
+"jugadores": 12
+},
+"296": {
+"antes": "56906fe64ce42222b28d94eab79aa61e126b53565321823c7ad5afafe80fcce4",
+"despues": "0b342bbf9e621446e50179a00acb985330dd548ca696cdf93ecdcb12f28cbfbe",
+"jugadores": 16
+},
+"297": {
+"antes": "78a8fa9af441ba0b83794ae897ab127d25c0a0a4daf6e0df687b03fe4afeec2f",
+"despues": "a9c92f5749b652929406dc06eb57f639a706a29fe2a5c939d2e5adfd909e39ae",
+"jugadores": 12
+},
+"298": {
+"antes": "927b8e4ee5bf4d6f72d92a09bbbebcf7e75a4df526d8e260140a15b5048a99c6",
+"despues": "2aca86e7ce1363aa8347355372da61142a4dcb6bd31ae71c65d240438fa81ea7",
+"jugadores": 16
+},
+"299": {
+"antes": "93d3fe362ae3e183c425610d9603b5fe29ef6f8e309cd4d7d3b24ce7ee286d97",
+"despues": "390333d31212fad2f9b3462b98e0468677ac28693102a577b3c063f404c0c372",
+"jugadores": 16
+},
+"300": {
+"antes": "a223dafb21bd6f6626d28bfa2b7dcbdd3c60b2c4f2df3f0aa7d57f615422a675",
+"despues": "39d1df3391b8902ec0a96b37e0fc9545e25bdb12bf9bec44361d8cda6d935e87",
+"jugadores": 13
+},
+"301": {
+"antes": "3ddc94461fd12a2a0f1aa6578b418936c22bc2305ad56c3f7bab71e3e2dceb9d",
+"despues": "72b37be99368d7965e886ae937825a8eed30914adb5596b0d6af78c92d6d409b",
+"jugadores": 13
+},
+"302": {
+"antes": "855cc0aed6bd5cfe87a92850b85e9eeec440594ebc3c79a0ff03556e1973c36a",
+"despues": "0a7b1edbeec7d92dca922741e8edfd71903288ad4aa2c0a4c84e841dc293fd90",
+"jugadores": 17
+},
+"303": {
+"antes": "a8c38841cf2af3a17d3efed8a40eb22cef76a71433ce6a8afccb9ac41f2c3c44",
+"despues": "abf1ec59e189413ba914796abc9c8ea0499c925b76d258da328a1409b10b7951",
+"jugadores": 11
+},
+"304": {
+"antes": "0d75519f00f0587191726a23e647c5c478799b440eb292c9a18d828c35cf502b",
+"despues": "0af53f5dbf6a5f41a1546a83cb8dfa614c960ccb0fa2c4884620547953ed519a",
+"jugadores": 10
+},
+"305": {
+"antes": "2a80b7f93d60f45c419cbe6a72d1b19d54023397d40b52bf660071c0978954be",
+"despues": "dd0919fb39e5b9c682f741b2d013646527d6101d96fc7bc8fdbdcaef71c19142",
+"jugadores": 12
+},
+"306": {
+"antes": "a09da10c2e58725ce9c182d8165dee7782f7d6cd44ccfb88a68563cf06b43233",
+"despues": "94eee992c79980c1d06ff2df01a7224cc7d6bb3586fbb5ef810cd3b451640d8c",
+"jugadores": 13
+},
+"307": {
+"antes": "19bd1c6937506939377e69527d495ef330ac87da0c92ae59aa9827ab65ff00eb",
+"despues": "ceff7d5b2880602f9412efd25ae123c42715b778aad39b754c89d8f905bc9a89",
+"jugadores": 9
+},
+"308": {
+"antes": "217c55171daac91e92f046203cedd9019a40fdb8ae00208cca8dbe94e25b2a02",
+"despues": "ff95ca80d40097362342bb808a021043248d7813070fe6dbb7a90da65654c2dc",
+"jugadores": 13
+},
+"309": {
+"antes": "f49c8409b2507e47beb4975f2aaa14f216da1c7ea0edac9a8f2367f66a26c573",
+"despues": "fc673d8b7b2ea40a75cd6c0eb6f5073763744cd198cd638237b7047237f29229",
+"jugadores": 17
+},
+"310": {
+"antes": "df141fc77a49b3fbf1f6588fef46faebac388e6f069a4f301fd4cea529572bcb",
+"despues": "43d1b23e8a88117db2fb47a6221781e0fa383ec8d01a3635d64a4e74a20c8cf4",
+"jugadores": 11
+},
+"311": {
+"antes": "cf7bc186e6cf944a92455434070df0ce9831a24b82a1d71329c565484f3c74bb",
+"despues": "dd7205986ba99d6906de56acbcbd1954ba336b2366077208a1bcf6bd05cd8869",
+"jugadores": 12
+},
+"312": {
+"antes": "c9e47e370e427c1d393f6b88e2659dee5d557d34ec0d08832adf02a5ab095d72",
+"despues": "2fed90fe442e1c8857df8ba82c9317c680e6ac328dcb0e3b08c12328c32fd1d8",
+"jugadores": 13
+},
+"313": {
+"antes": "cacb0b4c186bec9512be7534f6d6e13da8ff9811610fe3c11131671324767f75",
+"despues": "b377319cb8ec5707e0f4b1a01479c34ff806a609233372a0e50bf2d4dcf48d69",
+"jugadores": 16
+},
+"314": {
+"antes": "f4ecc96a5698149239c16398c61a38c1f30c0e9e4803f51a373ec4c7a02bb07a",
+"despues": "6bc8e5500cc1e580a922ec21aa0eb2d9b3580b8913f47ac40fa1957bd2b88c36",
+"jugadores": 16
+},
+"315": {
+"antes": "3a762aa6652a0fbb5599d1ef200ca41fd6186d76fff279fd328655323c38d49f",
+"despues": "efeb69f689b8af9fc9dd5dbf94b845530d31f43865f1bc9ecc3a5afc2cb6eb0c",
+"jugadores": 8
+},
+"316": {
+"antes": "8a6da317ad8f3be545df4d38cb3efc68b3a564af387d9952455533a47dd702af",
+"despues": "234a13df4e977734d74d53649216ae1cb5eec49ba140e0155ab7e25ab424ec8d",
+"jugadores": 15
+},
+"317": {
+"antes": "cbc769241964b94be8af3fe1d8a47760e738ec0f37934a449ae017e30ae9ab56",
+"despues": "06853c30ca0afe9958fe46dfc740e04000738d601603a4c541f93812fa9364d7",
+"jugadores": 8
+},
+"318": {
+"antes": "19bde9efef7351355738fdc4d39494014d33d55adb130191fb903982bf62cf44",
+"despues": "59dea9232c021537561fdc9970f3cd156e3861783a9ad9737acc805d262ebec6",
+"jugadores": 7
+},
+"319": {
+"antes": "5f36f4bc2fc699933082621a0407f39bfafe455710b08485aec791eda9225e3c",
+"despues": "a44f11398a827b6d553d7b525e6046da28e8aa47d671973aa2fa13e75f258579",
+"jugadores": 19
+},
+"320": {
+"antes": "d4426b8d61b96ea0a2b888b8d865c1d2bcdd5802d12ad2e2958d2b9b403cdc11",
+"despues": "9836d214294346b9a3fc9ee9b212a84c49a4173563c5c4c31d1546ac34fe2471",
+"jugadores": 7
+},
+"321": {
+"antes": "d861c1a62fcf3778b339b5513bdbd7bf0c1ba82d25e190fd0346b612601eb39e",
+"despues": "7c6283de1828ef456b67c3241aa80f99ee58551988d37fe29d301831c997e520",
+"jugadores": 10
+},
+"322": {
+"antes": "68484ee9221fcd81464b5b914364df3cc36787825648c51643efcec06c0a852e",
+"despues": "92f68ade9e0fda942d180e96c82d0165cfd657bc5233f8a1c1249e19906465a3",
+"jugadores": 11
+},
+"323": {
+"antes": "3b3ce124d02190c306b9362374543de7c4e6a0b0ff68c5829e60e9037c2f41ee",
+"despues": "ef24cbd1b4b718dc1db0e5cbe39b4ac46c4eeb11c98afce9df9041e555478466",
+"jugadores": 14
+},
+"324": {
+"antes": "2731ab88c3bbb0b6ee78773c610537b36344ac353a87256796f6f6b2ffac86b2",
+"despues": "7b0fae52ae89deb91740fd8f236e8f3bff84aba1b29f6305cf8a258ab5930522",
+"jugadores": 14
+},
+"325": {
+"antes": "c5187bf1f094decb0cae6bc433b88d34ff9876c89fdcb329a33c9932c58948c2",
+"despues": "9bae2f46d1e17ce949b161c83bb60df7b302c2eed2ab3e31857e853cbd4b212f",
+"jugadores": 18
+},
+"326": {
+"antes": "5c4715500c9d8532a3d7ad9d1848fe5e11d128955d1d246c68403c38df18b472",
+"despues": "73b360d3f512eb9d86fc0591cc966f6a91eb8ac385e933e2df71568fa2ddd956",
+"jugadores": 9
+},
+"327": {
+"antes": "7a5cbcb41a8a35ada97c0138e1260326c3845d48f99ccb9a6d2bc8ebd36e991f",
+"despues": "a3ed1c0e62bd998e821eed955ee532fbdecaff6413f6332a677265d0673adaad",
+"jugadores": 15
+},
+"328": {
+"antes": "6f3587c17c641afbaaf7d7cb3dacb4914568ac7220756d73545be23c469e9d1f",
+"despues": "f766585734ef41cd5fb733c2f38e1914aa838c13eef625b3a86ec85c9f27f79d",
+"jugadores": 19
+},
+"329": {
+"antes": "ef8b3806b5333f8bab76fc89b60146382561113c7c6e8deaf377f98616dceb34",
+"despues": "a6f0d6f6621a967605cbe7b5603b174187b368a6d67413e4d9346f62c1362051",
+"jugadores": 14
+},
+"330": {
+"antes": "88830f4481efae5a34bf6f171659932aa5989b5dd195a4032f85c9f80947eb61",
+"despues": "5a629b408e3b44a033d41153508d93b4504b3437ae5744a385b4188e664c75b2",
+"jugadores": 9
+},
+"331": {
+"antes": "9e77ed385224025071f2ea276a7756338b6213ec064a072283fd4a667ca2a1c1",
+"despues": "fd9ec06897778b1d867c653e87c578207e733c4dd1d44d388cf8dce91c9d4f3d",
+"jugadores": 17
+},
+"332": {
+"antes": "4b81113564f127f7262b45e106625e09c74937cb1376b2233cc6371ebf496e1a",
+"despues": "b281dba3403b5fdfe9cd5a9f09635ba35d1a285c865a7f7eb6a766daf79ef634",
+"jugadores": 10
+},
+"333": {
+"antes": "5bca056f4a388370a9afb0983e583aca34ab51da1cd9f74831dc924c04160557",
+"despues": "b81834156c291953b494509394dc4af6bba8abfa1c1682790b8d189d31dcc2b4",
+"jugadores": 13
+},
+"334": {
+"antes": "0466ea6867cb25273b84f058069a7ec55e2d45225c9c166552fefd3d3d48f11e",
+"despues": "914c4bb1803bbbc46b308c262e628f9df7b55c5625e03495b8bab700a0f4480a",
+"jugadores": 17
+},
+"335": {
+"antes": "52df19bda747005c5e18162209e1275c0727319d102837c3f86ae0294efad7c3",
+"despues": "c8b2d5058853dff21a8e092e497cbd2f16e461d960f6ac38d96817b7184ae300",
+"jugadores": 10
+},
+"336": {
+"antes": "cbf6d04cdc24aad3a161875637f3026cc1c33cc283552bc6ee8bc93be2f4ef4f",
+"despues": "4f5e20a0d47b31987be7a1484038caf6f665e14da4b6ad0adbee5c99c2f46d08",
+"jugadores": 11
+},
+"337": {
+"antes": "f7bd6ff540179bc7f885cc0aeb30287d124e3bc6317f7d114e601b1667b14f32",
+"despues": "fd3eccb0923b1e69134a5c08951e33383957271f93d1c5f0a6b0e9fa80b32f2e",
+"jugadores": 12
+},
+"338": {
+"antes": "729617c85fccbea757363f9ea75ca55740499452e0a6e8fbb5f5c26f64c2a203",
+"despues": "2999a3d8a80279730a6c9cbac9c0acedb193bce67767651f52c982aef51da1d3",
+"jugadores": 11
+},
+"339": {
+"antes": "1f1d94aac784299609a1c68d5ae1dc1f93454362ee14900c7b153c38505f5e8a",
+"despues": "ee21e084fc2e24dc3d275e3558c503461f727fadb60ec115c7250f671e12db2b",
+"jugadores": 12
+},
+"340": {
+"antes": "ba37db7f5b17f5a0bb48e626731739d700219836a96a1bc32fcef96b7504f7db",
+"despues": "e74532d7552beeaea410015e2115a70ea0b26867a7cd86be4ec5e34606acbbb9",
+"jugadores": 12
+},
+"341": {
+"antes": "259ca88d97a73ddcca8a112c5870ca1d1d2da0ac78f577325ddc094ce483d3fc",
+"despues": "6af3bd4a65db9453eeae257ab4aeff3335d70452a644fc1d7f7c5a6620b48c81",
+"jugadores": 12
+},
+"342": {
+"antes": "cac9fb95d918ab585f3634b1fa5361789e94e54309ae140a92032ab34222aa3c",
+"despues": "26011e4e8a8d3d6739365d7ca94582ce25b46d339bf839a44a2db493d3345eb6",
+"jugadores": 11
+},
+"343": {
+"antes": "91b237e668544de4df9ccc4505b3eb3688d008cc7c1c6029014d7c04130a3d45",
+"despues": "b6c10b2c372ec2520894486e7b39aafeec368797a538711c7af31e8bbc959af2",
+"jugadores": 12
+},
+"344": {
+"antes": "076dcea5c773b2785999e0de23add1a69bb5ae98edfe50e40e8c1d4e006fa68a",
+"despues": "67bc56a8d4a8dd9217eaf1078cabdec7d8e60c3b67f0fc30d92c3b58dc5615bd",
+"jugadores": 14
+},
+"345": {
+"antes": "0473355ab7c187f13f9a574bf3cdf38825624f627154a9355ccc6114b9401340",
+"despues": "34262c2a112056a2e9cf13565cf4ac19df21bae5110bc9c4708893a156d3e1cb",
+"jugadores": 11
+},
+"346": {
+"antes": "3bd3cc7e993c61a7e1450a69416d4b1a6c6b70c012bf778ad223f47756a48eb6",
+"despues": "7598b585fe09efdb9daa6c88ad77c0c515cbb20a64ffa07bf6112d80213d9518",
+"jugadores": 9
+},
+"347": {
+"antes": "eb84102acae071fdd1b89e4d0eb2de33371420f8137e74f64c4059814f19f412",
+"despues": "d4938faa635a70856484029e8ab13abdc2fb34485bc7d69a6b6089154a07c7b4",
+"jugadores": 14
+},
+"348": {
+"antes": "228dc2da053b2db266b908ce7d3802b318752eabb8a844071683129ac47c73be",
+"despues": "41d6f55e782675561cd81d5007bc0d31a00bbb7c54e36e5947e4e5e2a7c4838e",
+"jugadores": 8
+},
+"349": {
+"antes": "510166bc5bdddd4bd3ab6701b0059707d13880c2471afb22a968d70dd3afae0e",
+"despues": "d4fd19dd68f68acd54e93997408cc879d9e00ed166683c279afd36e6b046fe95",
+"jugadores": 16
+},
+"350": {
+"antes": "5de0348f756616e7786911ed76cda1d09294154af6b600abb2421b67c1e295de",
+"despues": "9eb73ef819dd63fca637cc3165af529e3df7eb7906a5524300774517f09cf892",
+"jugadores": 8
+},
+"351": {
+"antes": "b278e37a875012cfcc9f8b29a57f071b8e89fb473547a70f9fb7dbc67921eba2",
+"despues": "5749993b547187b95b9ad00d04cf199d46bf0d645a11bc32dbebeb0eae8f0d8a",
+"jugadores": 12
+},
+"352": {
+"antes": "3ed548fa60552f67fde5b4c39a96c0724ab190352988bcfc67781a39820d472c",
+"despues": "45e91f8c4bb29c6a2f4f96729837446ef94127fed7d1e89fc8d7678df601bf46",
+"jugadores": 11
+},
+"353": {
+"antes": "a1b0ed89a8dfdffac0da4154cbe6e1f9ea286440f38671d2b1d033fc23cca4d3",
+"despues": "7324cf55f980468d2868df51e4a57b03b865c310fa2da3dc1791b45528eb2c70",
+"jugadores": 9
+},
+"354": {
+"antes": "a61e752f4f309f763ab07be84fefab4850fe83e296a82e0db218d0c3ab6fb364",
+"despues": "5a9600c771c147028aec4907631a2a48cc9ca60b6c24b2f478cf2b5365169364",
+"jugadores": 13
+},
+"355": {
+"antes": "964f0568065bc57415e4d238010a2918ba47972e396260534edc8d3ba3da8cb2",
+"despues": "dcabecf4ded43a51416a61afcdcc45e8a970b44edaf27164643eee62d607048a",
+"jugadores": 11
+},
+"356": {
+"antes": "188d43683d79146762a9810c1c5b7450ba88f8fc82d5005032b7d978798b9be8",
+"despues": "8a845e94934cfbff0cfd9ec851ef9590bd0a808d0cfe6a7407ec7ab294e744cf",
+"jugadores": 12
+},
+"357": {
+"antes": "c97938a308c312ae28145549f28e6d8667e83870852e6addc6d5f922deac00cc",
+"despues": "8462f8504d92d2ed283c6ccae651d4d4165286bc943962228d29f7380449777d",
+"jugadores": 13
+},
+"358": {
+"antes": "e5d702b4b730b7e23d9b94075c43d441e850ce4dadf6d878495649a16fa39ef3",
+"despues": "b4ffef7d8e8523a0ef35e145b1e9bb6f8a98925655297bbba20f380778fc7a30",
+"jugadores": 15
+},
+"359": {
+"antes": "4671a13d112e4efedf82495d2738b9dcf76e38cc8913f89c3129765aa9f543e0",
+"despues": "bfa2bd221ebc244228d20dc06745c0804e01ac1ca40b26ad85171c205476b744",
+"jugadores": 10
+},
+"360": {
+"antes": "608238f888ad0bc2af1bd4f04fa05042e96bdd6a03ba36f3cb701603cfc4d574",
+"despues": "1d35b2fc788aeeec8e0a72af569e8c29685fc0291aa6a3db7544a6ca46c2ec8b",
+"jugadores": 17
+},
+"361": {
+"antes": "e92dbd872a1ee362bd1d7eb969b1cb1fa44b5c09b23646eaca0f34b46a0dde24",
+"despues": "26a80d7143de9d5c35b4d218218c88d4f3d960cfb1f3a883733391ef47bd563e",
+"jugadores": 19
+},
+"362": {
+"antes": "ebed200606cad73a8ef7667d0b6d64408e4bc76922cdc7bc6796a74ad2e9454a",
+"despues": "7c8a1b8e1aa710528de9516bfe38c142177122d67ebb54d7e96a2a0c93c17703",
+"jugadores": 19
+},
+"363": {
+"antes": "d14e464efce7e67dee92883a4f4b634daeebdc4478707110d5e2b2cb1fed6e2e",
+"despues": "f79ae5d4aadfb3f5df574aaca3aa08bcf05fb97f329b1fb10020af17397bad97",
+"jugadores": 15
+},
+"364": {
+"antes": "271f563eebea5b2988d646d6a5329079f94d9c621d0b27a3b62a9de0de6de5ae",
+"despues": "07fbcd1b5041209cad196de4d5ba724b4f90d59ccceac3d7767047f286d0d326",
+"jugadores": 10
+},
+"365": {
+"antes": "e7e16a6050afd4e1785f5d357b9165572611d5b25d7ac112a43b1f29cfebe18b",
+"despues": "b7a4185466537052476a973fa427e98d5b65cd2a1e17fc86ae275dcd2f961a9e",
+"jugadores": 11
+},
+"366": {
+"antes": "1377f76033a04648cee7dc9718ac8fd470324539b5fbe4796019637d0b00f518",
+"despues": "1d8f7da1efed14f53a726578cf53499a724244277c8749427906a7338a121e52",
+"jugadores": 10
+},
+"367": {
+"antes": "db188ec66eb1b86a20396536ba2b0cdb774b4c94ebb0eb952ac87a422b4c43f8",
+"despues": "b1e8e2b6f565f728d0dd9cab1610221ed800304af8f973f32037e3f4cd34b6eb",
+"jugadores": 12
+},
+"368": {
+"antes": "b97c383a53524f4efcd435270400daa7932e88c1bad9c22fe07cdc74623a6ce4",
+"despues": "193f44eca76c562b2079611d8c5fa9b69f7f339be09b758dc4616ec57bdc6045",
+"jugadores": 11
+},
+"369": {
+"antes": "7de5186be0b2af39d0d81c9a12dd4fb8851bfc4d4c1df7eb844aff69fbe42402",
+"despues": "5d1532bd95ab68c37bb6f303e4af3075f9211913c9ae4d18181ed322195a7915",
+"jugadores": 19
+},
+"370": {
+"antes": "de366627a2b9682c9e46b896314d27dd4a7b14d1a881e2729342be365616691e",
+"despues": "96dca5517eb6caff80bb4d5852f0a5366f0c3e079d8b1b2d3bbdfd77bed4eb0e",
+"jugadores": 12
+},
+"371": {
+"antes": "2687e73747510e1a2a5c8da207023594b16e64242dcae064014bea19b3729f12",
+"despues": "b8691424110be2dc23926a7de1dd52eaeac32ee62114ccd66aae1698d3e59159",
+"jugadores": 12
+},
+"372": {
+"antes": "17daa1cac695aa61fbe677f1ad89fc3600ef0d6310c0e700b1ca6f204a084152",
+"despues": "2d46bfdd5499b664ddb2485270499002f4a701cec6c406fa6a9474b516c0dfeb",
+"jugadores": 11
+},
+"373": {
+"antes": "e45e36dab2e0cd3a7f9890facc7cbc9014120ab0dd8eae5a14abd828544305bd",
+"despues": "498d94b6df388d50ee37370f501998c5e4606a3237fb3a6a25e24497ae0e5681",
+"jugadores": 16
+},
+"374": {
+"antes": "6983c5b5fcc87f3e3ad72d7e160f666ae3fd0968f3cc015d445cb7494cede7f4",
+"despues": "d4e6f42d0d676b308024c638b2f586acd29b3b16b6e77ff5db646005de1a8074",
+"jugadores": 9
+},
+"375": {
+"antes": "0e5233659f1c6f0a0a6cc06abb57805ee3022f874385c81dafbea08ddb0fc452",
+"despues": "998f817a81b466b9a54b10e2cfa5005d0b00a20f44073ff1974113075ec1e8fd",
+"jugadores": 10
+},
+"376": {
+"antes": "edd441ea8c131a3644cb950ae18d3bc6dc38758a5aa9fec177b29e4c9cc52cb5",
+"despues": "de9227e3ab2aabf4da6c1898c7eac89be33b2b68fdbc05fc72f62a45bb69046c",
+"jugadores": 12
+},
+"377": {
+"antes": "4f8c166cddba6d7d471b50c2741691b7f1e62592a2549f2b7d982067697697cf",
+"despues": "0b2daa12f68595fc812a52b9fc3d97819842c068b196752ff72ec7215fb7e3b9",
+"jugadores": 15
+},
+"378": {
+"antes": "bb8ec81e866019ee181c307c3ce5765649a73138a7e938bce3038ee146795b98",
+"despues": "cc7c109527c379952de225963d418bd9e2f7e9770de5bf04137942fa8482c2b3",
+"jugadores": 9
+},
+"379": {
+"antes": "8e71c880fb8fa00eb906fba3468e03eb95d396bc970e8fb8735e086d93eea264",
+"despues": "f8870bfa5a9719712f9c061d33fa1c0c8eabb26c89d425fe0a7d304d1117829d",
+"jugadores": 11
+},
+"380": {
+"antes": "f4b74ef134b6aa34ce217ad93d0bb789236d4098e16ebec4442381be08eafcd7",
+"despues": "e366f98c02bb51cb924e95a93fd9268b25ba46050aafba7a6f790ffa0f48dc6c",
+"jugadores": 11
+},
+"381": {
+"antes": "393aec357235e874d59ec6ab4549112b1ec9428c4a61ea1cfff7444eaea42c2e",
+"despues": "84ca88747840cf23f9a4849d4194d5a0728e572b52ec7557eadb246718c1e8f2",
+"jugadores": 12
+},
+"382": {
+"antes": "b573f78691bc476057d6e3c0e981180c936dde6ce6e4b47679155667e8e230e4",
+"despues": "a97dea3a530a8a9cf2004c205a26fc1d36c9bc243462c9cf41fab62ac7e09cf0",
+"jugadores": 13
+},
+"383": {
+"antes": "b3e72508ebe5259eedebce77988a8cdabcd78ba7d48c1e06f8ffaf920d97fbbe",
+"despues": "028345910edc11715402b42e5add614c2a793b9a277f9767ef1d3f9092d77196",
+"jugadores": 10
+},
+"384": {
+"antes": "4aab4aec20218e82774ddc2590a4fb4af279aac6d52382f1fb8c5390af21af3c",
+"despues": "c00d046943210ec53a042b712aa46ccb202ed657306cf8f16dbd39365d4ab158",
+"jugadores": 9
+},
+"385": {
+"antes": "621a686e8351216187f1bb016eaadbb66c5d903923d7830e83d3d7cd0c4f5944",
+"despues": "e9a3e09ae7b1a1d34922cd582a45ba38e4f2235b5b62430753495aa4c24d86e0",
+"jugadores": 18
+},
+"386": {
+"antes": "3a2d522b449647d47d7e7665cd1b190bdca25e237ed1ea51f4182b92bc3113ae",
+"despues": "cb64c299c132a4500ad83dd77e70bba9e29f12e058658599e0841749d0830d36",
+"jugadores": 11
+},
+"387": {
+"antes": "b5e01a652b943d1cc846f9cf9a99e8127069f7a95994cb8cfcf64a1a3bcad2e1",
+"despues": "e638af7a4c2b3d169024541490efb2d4a80c1c4e4e7e263001c0520d4017024d",
+"jugadores": 16
+},
+"388": {
+"antes": "28600dc2de15c98ddaa8eabf2686ac27eed3d27ca7db14967bb6d76990632c37",
+"despues": "2a6fa9480e1449f67ab269f1cb63c2fa1df34f27017c424bae1e6fb38bc196f9",
+"jugadores": 13
+},
+"389": {
+"antes": "a3c7da0fb8fc0ffc48d3a834ef50e71a8550c75920d747aac6fde9aaf0584454",
+"despues": "4f7221733b1065b4151e228fa5a0c154e0d911f5b360be8504c3a2ccc4eaa63f",
+"jugadores": 9
+},
+"390": {
+"antes": "bfcc28c311c2f04667d8cef0ae59fc2cc14e1ffa4936506d3ad976790bb1c4cc",
+"despues": "65d25bf5cfad7878c75e640a2a7cafe98fb52576af77a4bee5b63198dbf32b7a",
+"jugadores": 16
+},
+"391": {
+"antes": "05dbf7d2afa7e53e3aee6fee4e0fb5c1a2f780ac33a62f3a29455cf7141bbf66",
+"despues": "6a553f76d42394453e67c51bfcfe345b3d85e2600b816b0b91f834cd2e38622c",
+"jugadores": 8
+},
+"392": {
+"antes": "21156c16ca2d12da0205c05f1226bf93c1672e56d215b1726faf935b7673de4d",
+"despues": "5fb4ffdac63a9728b15c6073042b882350f4ebac203d2b3d70e3df38fc18ee4f",
+"jugadores": 14
+},
+"393": {
+"antes": "2129f629657d9e70754a416cfb092f198479ec64c1084c71683c55d103984f0c",
+"despues": "a0d0b726c637b94f8809968d9c7dd4b1cda5dac868dc7b9603eae5a5a5232caa",
+"jugadores": 17
+},
+"394": {
+"antes": "b709f4826b5813724fc2d4fac4264e6172e61315f3a2645a79dae3d5a311fe79",
+"despues": "a043233b2a8bc624dd534417a3da3ad433531799dcf2eee6c403afa31002bdc4",
+"jugadores": 8
+},
+"395": {
+"antes": "0a30e85850c63561153805cce1199f6b45fa243338015a62470e65146384c089",
+"despues": "b660857630b0e81052a851ace28d4c9c072b1c31728039437d3cc747f34fac89",
+"jugadores": 8
+},
+"396": {
+"antes": "b6db3549ccb66f4b1d60a305316803fa81e6de037ae60254c85e3b8109ce866c",
+"despues": "0bf6e43f29920772867150e27132e5b5707107aebf4e26e89ffbdb815f98975a",
+"jugadores": 9
+},
+"397": {
+"antes": "1b018407f47085910e41777af3fb97111ff0ca4ec33f90293209169a04aa436f",
+"despues": "a7bfd3d973bf18dc3a6eb9ae1ee3e657bea17fe35509323e6bd232a87358785f",
+"jugadores": 8
+},
+"398": {
+"antes": "17e54ed05b4c4377339766663c8e0bb152cc8d23c07aba63ca8c4b19268d72f6",
+"despues": "219e4a10cfcb64f4e5383799d60cc2a92ec8a8836a6ed6b41857cf3d3aacab50",
+"jugadores": 7
+},
+"399": {
+"antes": "58f8f09876b0da28a7b30e05b42835d40e1949a881a61c993fa1ad58095e9785",
+"despues": "4248057061a27cd791016422eb6151127c0b28c858ab6fad92e19bf4babb61f9",
+"jugadores": 11
+},
+"400": {
+"antes": "87d00f2c82f6bfc1bcc57a7d4c0a51b846fa47b9605c8ad7cf524f6c8c53981b",
+"despues": "f746674d6cd0ec6cb385db21b1d7e67f68b9b9af6a017620e797d8df939d2e47",
+"jugadores": 12
+},
+"401": {
+"antes": "92f04066a1eaeff39691710c967c46ea553ba25c245d04dc80aed834bee4dda7",
+"despues": "2e829b33fcff6a7b35a7db8b5a26fd5ed6c192b929a77688fde01f6fc8f0a805",
+"jugadores": 13
+},
+"402": {
+"antes": "a9f831d6736cdb899855570a4e67baece8bee5e4e22b507793342f858ea914eb",
+"despues": "9916b7b7a84493f964aed56a6660ef8716d2f72588e644239307a84b5a5663fa",
+"jugadores": 15
+},
+"403": {
+"antes": "99c5a27dc0667208cabcfd5c09e4c479d06f571c542b0ab13143998f6c2b9ea4",
+"despues": "11e5b12eecd1d494f8fd96c883e441793b46e070bfa33af5935baa3cc63ed138",
+"jugadores": 13
+},
+"404": {
+"antes": "c105946df0c5a1d2a080e757e4f0fb50f9160fcde83d66a188c8b0e378bf6527",
+"despues": "3db0faf7dc8451ea603488d010ad4496d088fa5a64aff3ecfa253bdc514943aa",
+"jugadores": 8
+},
+"405": {
+"antes": "5298637fa1cdcbe1f2f16a5e3fd38e7f205a10c8e5bbae2d56d968adc842c270",
+"despues": "bef2748a43c9f6b29ae8c20ba2e98c08308f31641d94b693d394e81dda45a82f",
+"jugadores": 14
+},
+"406": {
+"antes": "3826834134f034ec153c4c84555674b3d8cf66a227357ea198072b5d26dfb625",
+"despues": "570562ed99c7d6ee1c7dc1706bb293addc30e61e7fedbe777f65df0c13642b71",
+"jugadores": 11
+},
+"407": {
+"antes": "cd491a7d94e0142c038769d8d3d49cc4450b209b0f1fc424696894b68e9eff94",
+"despues": "bae9285e5d83be240cc6b8a3de72764804e2f8e9d7d8fb4f1420678d023fae29",
+"jugadores": 19
+},
+"408": {
+"antes": "e7bc4e25ceebb764ebb5aca54f9b6300f4286c770bf5f1b7d58c32e77e95d9a9",
+"despues": "8c16d697fae1ba47fb09ad64618004d88cd075fb56e02ef0f12cb07fb16c3c2e",
+"jugadores": 11
+},
+"409": {
+"antes": "b72974d125f816ea1b69bdc22e07dc1d9110928ceb29189e5fbf41f03f5506f3",
+"despues": "f3e9f738cbc8d14698665462017bf0c16678f88797cf867f993a390677781066",
+"jugadores": 16
+},
+"410": {
+"antes": "669ef3e4641a75a2d366250afe8529b0e72293f3f5e04ff10ccfd8110691ccc2",
+"despues": "e44050e9eb1ad85be37ac75c9bfe0cab54e6d999abe2fe9864140620a42cff38",
+"jugadores": 18
+},
+"411": {
+"antes": "6783dd7d29f6541629ce7420769fecc198cf5c468dc1b948ac63f427b143cafe",
+"despues": "f7be40ac27190ae9bb36177720ee54a61e81aff6b4c6e08942d32098c28bc1d5",
+"jugadores": 10
+},
+"412": {
+"antes": "acda2819c3943821ec1eaba32ce724d3ab1858913488d02c7a0890b4507727c6",
+"despues": "228c6133b5263d6306252899def5a886794fe7810d9d0d95644bd6974ed5d9d0",
+"jugadores": 4
+},
+"413": {
+"antes": "bfcf5c6a187b7331744b7bfa8e397953b5a33da20898a7846440d5b55b0cf993",
+"despues": "c39d1947baa83c5d60ac3b10baf78bfb62d856d009ec3d940c9392a25f1c7575",
+"jugadores": 16
+},
+"414": {
+"antes": "96d6cdd7440f4bb2000c097d2d27d1407679af0cc7995afaba4ef637d8320b0a",
+"despues": "64b21b75620b79bbb14e3f8705bb9411d269b1b659e3cf3c000991ea00c3fe3a",
+"jugadores": 9
+},
+"415": {
+"antes": "3bf562376beff61ecf2462518423c7606011a87c59f013e492c4b31c05f56d05",
+"despues": "7812b7e1d357c2b1bc0f8ce7338ecb2a3fe2d168f844471e0aad09aa6bc46999",
+"jugadores": 13
+},
+"416": {
+"antes": "5fa2857a12d0cde86d73ffae30ee90f7664195304c9444f118ccfa6cff107b9b",
+"despues": "bbdb9a1b6c604b0e73a7495c883a71740bef2b22df6b0cde59908714fad86019",
+"jugadores": 10
+},
+"417": {
+"antes": "1bf97a912d85ce7836f1f1888c7d661d527328863622920513f5372170315083",
+"despues": "cc52036b83416df9b6761cf70cc777ab59ee1a6ecc79090ca4be44b068d81ddc",
+"jugadores": 12
+},
+"418": {
+"antes": "af930f6ae5c9d5ed2aab6498c7bf4c241fdd51f119e3b10a340f7a4db2660ba9",
+"despues": "a0a588f8f9aff6f9c065d02d646c601035d6b9d4b126a08b134344656dfc3ca9",
+"jugadores": 11
+},
+"419": {
+"antes": "e1fe161acad405c58e6a5230f6f7dfbf87521557b30dcf0f52ee9f4261e98e46",
+"despues": "d705a4063d7eb54710245acfdd3a938f1bf823f691a657580ee22908746c58aa",
+"jugadores": 6
+},
+"420": {
+"antes": "6ae900b01eadbe38d69f470f6140482d3cac7a334176f72803b69f568e39fa87",
+"despues": "707fb9015fb42ed41cb1823637bc0389ff8571533b8b09674e5245b6e411e05f",
+"jugadores": 12
+},
+"421": {
+"antes": "e68b627c9fd080c348954bf6feba6b74fce18563d20a6b86863e6e2a5b543846",
+"despues": "2f617ebd384f22ab6e4bfbd1e081d9a038cc219f19454828162b5073663811fa",
+"jugadores": 9
+},
+"422": {
+"antes": "d38ea3b1b87fabf8eaa9ae1df2215d6c4e8ffe5c3ebcaaea62d82e66e607aa1f",
+"despues": "7b3abe6a82c394036bd09bb717a6a5db393eb9f6ec03ce9dce7925c6c1896554",
+"jugadores": 15
+},
+"423": {
+"antes": "65cd509ae97b7a0283c36896ea5d6f49a4292eac8c59f7a009c83ddeba59f2f9",
+"despues": "b8ad82c88b294aebe67813c73c27dc78a1d4a9d34fc8b1dd7ff3828a27a4cf6f",
+"jugadores": 17
+},
+"424": {
+"antes": "208d3ef6636ad39c52dd8a16df1f1e6ea31325a760b07362a146340aba3bbb83",
+"despues": "d14f20194f2aebcbca795be3e641ab1e665ecfbe369c6124045f9f55b2dd138c",
+"jugadores": 13
+},
+"425": {
+"antes": "337766e294aaaf82abc33285a829bd52b0577cc7e89b1a7d8edef9e01344f705",
+"despues": "9ecea041b4b715eccf990d0456169fd3231933a0c5186fb0a3d55f916309ff24",
+"jugadores": 13
+},
+"426": {
+"antes": "8937b2918fc43e37f05b31f62aa9ffbdf34b28dba0afa6a71da5647b99e9de1f",
+"despues": "2845127eb5548fe362d5484c1ba7146ff988b5f15f59977a822db270df449a82",
+"jugadores": 16
+},
+"427": {
+"antes": "1ee26b3506baf6769801187fb792f50055e445e54dceaa109edbecf06a0be541",
+"despues": "93478c143f04c0da3eeaa7817826223107a448806f8a4b9b81d98f6c4cf4eac7",
+"jugadores": 8
+},
+"428": {
+"antes": "0e8a6e5a6e66d6961d40aceac3a4a9cbaa5c65708813c05388f949eefe5c26ca",
+"despues": "227d7138510d502bb7a77e87196851e382b3c536f52575c4dd9f59d2231dd4dc",
+"jugadores": 10
+},
+"429": {
+"antes": "54d992fd52fa40b9f5260713cdf99bf43ef1596725bfc828954bb33b84fa35f2",
+"despues": "57711c0a9863d0e1db1ec6eefc9910ead2e68ba9b797c3bf9fe3573996a2f2c7",
+"jugadores": 12
+},
+"430": {
+"antes": "7e1df8f3df928790449e918c0b3acca4941800fb23ee3a9f05df45c3cd486bd4",
+"despues": "2f6a2f6f5b7dd044cc17c6f0f6839a3343de795a5dd0a39c8be30f389f28815c",
+"jugadores": 15
+},
+"431": {
+"antes": "62f3793895ab40fd9bfabf0ff23c50ae721b9a51d692cf78d9d2aa56b7f12f05",
+"despues": "0f788e8d6cd1239386c313f118ab45156f37b15bbe354bd1061555f388cd4697",
+"jugadores": 12
+},
+"432": {
+"antes": "b1777274845b8840ddb8eda49acde66fa0f6da33cb2d234ab92300710c678d05",
+"despues": "1b5ea583562d620484dbf37e44d9dd1256e317282d07d8a7850de9c73466c48e",
+"jugadores": 17
+},
+"433": {
+"antes": "7dce16019de187ab4df8c26f685ec37f3a0f327025dcb8b84607c90a7d372a79",
+"despues": "785895a0278d01e6720d9077d82f470c86c7508fb32f2ca5123e8e81e8779c24",
+"jugadores": 14
+},
+"434": {
+"antes": "c348d95d083b1fb4676c2a9e0b8184fd55067b508baa3a23864f1468fdbde076",
+"despues": "088b526972cf8af030327aeb1587c45244f7fd7e2c6be080bea8895f6830e3c8",
+"jugadores": 7
+},
+"435": {
+"antes": "6747e7ca8e6ddf38b145c4748f00afc1faa43f99afb4591c665bfa8692452989",
+"despues": "4134b0f810def2849a1d80a7699675da7afd71d24e8db1fa87b5dff55110aaf0",
+"jugadores": 15
+},
+"436": {
+"antes": "5ca73f9426255086b0320ad12adaef43198d76ab8bad93e1d35ead274d50cf60",
+"despues": "3a110fb3a2ce49a250289105d93a48fe5b4d6fe308514ad153ff5adec6d9c204",
+"jugadores": 8
+},
+"437": {
+"antes": "048d3d6189f3cbbc708dd8de47ea6a20c35e27d5c3c34a7612b6f7616418085c",
+"despues": "fcc8bac3ef5b0be4ef5181e3ca99d3aef9a791f29d9a5c67b67bfda36d368420",
+"jugadores": 17
+},
+"438": {
+"antes": "c674489d98b9ec2af65159e97b8dbdb9e1a822551894b5e8735c37288cd46f34",
+"despues": "2cc3c958c4020d15705f6dbec1c591634363d48fdc3528960f9979a8ad8bcdf3",
+"jugadores": 12
+},
+"439": {
+"antes": "65887f214df6df8a566fe155591ae2724600b1b2cb3afd54a9fb91cb62e46abf",
+"despues": "9aaabcd4ff4ca0ff1ac8a1430c4b1e0f889129f7e553fa8bc1d03af5cefd4f4c",
+"jugadores": 17
+},
+"440": {
+"antes": "4aa7171742edae81fc517f21129a08a011a5cbd68c8fd1ea59da96868c484d0f",
+"despues": "4a5a326b79ce2748e10b1cc86453e510b0ec97c3ad796e803b874d87d758c2d3",
+"jugadores": 13
+},
+"441": {
+"antes": "34f305cdf6a8cf97f611b61bdf8a9e27897955184cc6205260cad1337ae15da0",
+"despues": "40f3fc10a54c02759dd068d4cdaba51d642eb92f3ef1a6e6e6103f076248fb59",
+"jugadores": 6
+},
+"442": {
+"antes": "828b5d7e686c8074dadfb8e3ce6aff0f8db670b6077dcbb4fae65fe2e815c855",
+"despues": "a852d75cfb18fa2be373a101ec834527b10426186b7d9d20548e35ee3c5bf79d",
+"jugadores": 12
+},
+"443": {
+"antes": "f5a1f00b13507eba3aedb5dcad2c4eb474bd6e9c52aa0d71cb7dbeea648f6ea0",
+"despues": "5ef19e7462acec198db2ab5fa8bdcd271b1522f9fa968e4c89aa6f2d15f4568e",
+"jugadores": 18
+},
+"444": {
+"antes": "193c67608745f81d8dd0415df3592ca18078cde5932360acae7bd030ca753dcf",
+"despues": "192ee103326f1df6ef476ed90fe1964f05d9c0e122e74cd1a21860831ff2f27f",
+"jugadores": 15
+},
+"445": {
+"antes": "c5feb1ac1920262014432ea6ab3381268630aebdf5868448338c304aa099a8df",
+"despues": "3e5805f24b57882f4ee6d08513153aafad11837ca2f04057b90ea38ffe411e64",
+"jugadores": 10
+},
+"446": {
+"antes": "d7493208058109d721c73cda0ec75988a201e0b423e823ea98ba80b3d65ca612",
+"despues": "c989dde79ac669e375e43c8ddced94176feb1f53969bf008a72754abc6b43516",
+"jugadores": 13
+},
+"447": {
+"antes": "d45e0e2ba35cd768c53d4a3af3f53337d8ccef2031ce3f4ea0d0b39c4442aa0a",
+"despues": "93e4570c662e1f7c76bcd5d8194fb32ef623880d00d89a85b547575568322cdf",
+"jugadores": 9
+},
+"448": {
+"antes": "688f218d1ecd3792bb530ed1c14ac7ad5c43435b5a758824ccd88ceed1c47681",
+"despues": "c670d52f8089f7e1bca990ccd22c2b865cb10aab4420e5e1efc9b754532ea354",
+"jugadores": 15
+},
+"449": {
+"antes": "4359b0ae3b3fb81dcb00f9b39a7137ccda3f13286da08b06fd8dbabd6500360b",
+"despues": "4236868eb356dd8590bdf7d5cd1ebf99a56a1fba86a2b57f7ffc896769b7f8c5",
+"jugadores": 12
+},
+"450": {
+"antes": "3aaf4fabd59a9c87d8a39f3e3cbbf5306ca2895cad0f232b41663dbeb865c663",
+"despues": "f68011af32f3a4cf94ba2d0d03dbc11a75f07bb7125791c725a2c464ea07d1a5",
+"jugadores": 11
+},
+"451": {
+"antes": "43fa229d2f27715038ef159d53ed08fc16fa86ef3b192309d1fba2d583d79a1c",
+"despues": "24adac1879447fd35325e2d7ebd7da27c2e00d77e0949e755770cac0c21d97cc",
+"jugadores": 7
+},
+"452": {
+"antes": "e41011c8f034f393df82589ca2b23c8a0623021b206b394debbe28a750da2271",
+"despues": "ad9457b0b753c17efb10b16c427143f52c1591f3f6d5d9790461c42f7f6db223",
+"jugadores": 17
+},
+"453": {
+"antes": "e4550096b9084588e76e45543855015a49491eb7614a76ecb847d047f3fd13b0",
+"despues": "93f77472b5214f50679a64a6942d306ef41b1a40c6f9fac363d385c365d972e8",
+"jugadores": 12
+},
+"454": {
+"antes": "5e87d6678f394bc9812cb3c7a24716462c2ce1dadaaf39959c379b2e6c76c784",
+"despues": "fcb32c22393b96ac7f9af5635c3db62533b6170256bc317b38c4a19eaeeae4c3",
+"jugadores": 16
+},
+"455": {
+"antes": "beeef27fc75ffab27ca5907157924d6c8909e3c319e5db084e8a4abe8586e0b8",
+"despues": "525fa899d2aa54a4cc56c85d57fe68e847d49189f97e9721e793c2a1b4364255",
+"jugadores": 10
+},
+"456": {
+"antes": "13747ba83537c2ce25cd8b6039b304fa23745f24cd1fc361d50b025d20807b60",
+"despues": "d697d0c507dec3442f052fc91fd7a23048cf73acf9ac23bd9787c6264ada5899",
+"jugadores": 12
+},
+"457": {
+"antes": "aa1cf71a65cecf3e65f49f996913315b2a4fecc4dda59cdb0eb32478b5507eff",
+"despues": "f653998cac64eba547061d795e5833b26259c9c95bd5481664c7b75983174b42",
+"jugadores": 14
+},
+"458": {
+"antes": "0b358a6f5dde008a6d45ecd959bb13866b3f5819f6b23b80e973115670b55187",
+"despues": "3015b97bca5ad0cea55cbedc3309974d624386adfb215d031b13e2aad58c5b11",
+"jugadores": 16
+},
+"459": {
+"antes": "a99466db730ec43b4fc826686638ea9d00cc7503b0c2c02b8a42281a40f5fcb8",
+"despues": "edf046706bc53b25d0c52010dc7161c5f5743c666db39c43c03934372e220189",
+"jugadores": 15
+},
+"460": {
+"antes": "dcb9fb7bea526465ff9b4ffd500275971be0e520165e459786bd84272a706efa",
+"despues": "88da92ac2da18467f85cb7ffe6a8e579f80cb2abb8148b98af367a0721643eb4",
+"jugadores": 10
+},
+"461": {
+"antes": "b346f46fe33cf75e41c12002ed59bc761b824f55eb688f233f95a6160ba42e4c",
+"despues": "0092556c1990fa745edb44686fabb07b7c4374fd9a0eeb22bbdd27c80040cabd",
+"jugadores": 13
+},
+"462": {
+"antes": "9156b4dc2aaab3e978754001103c07e8cb1bbee6ea61541fd6b1da8c80fa22d6",
+"despues": "af86de5f91cce8732ddc9c629b63eda1dfe342e66647e2a608027efa3be2bd1b",
+"jugadores": 14
+},
+"463": {
+"antes": "80242e3737ec6f9e8459341671da23c3f00406983ff001364e0a558086697832",
+"despues": "27c577ac907739d05fee965b8acc0a9469004e0bc864bc70d25ce5b0e0a529d8",
+"jugadores": 9
+},
+"464": {
+"antes": "b5f6b97b8e6575105d913855a8da76f1777c77e5759921925a332c6f23a2c595",
+"despues": "80f4fda0228d70ed1c5363f812d8f780b0c796fb8b79dabd7a298b999dbc9aa5",
+"jugadores": 16
+},
+"465": {
+"antes": "8fa021e0784beeaddabed060a6c74c72723c5ac08731d3914fdd82dacafb5154",
+"despues": "343e42ffbf91b66bfe83ccc36958f42f0840006502180c2aab8493b34caa6df8",
+"jugadores": 13
+},
+"466": {
+"antes": "c771299b0f5408994f47b41f204ac183ad6fb957b82f658182db32e2bdb5334c",
+"despues": "358fdae1b3588efbcfe9359300fdc04120f951ae8cdce98705350baaa0400dac",
+"jugadores": 11
+},
+"467": {
+"antes": "08f1d28f145c8fe849718de4ce62157f71d30c454dbdd9309a8f363ceeadd19f",
+"despues": "0daeaec0a391c9415fea63211ef192065aecd5a6325d3e27d873edc5494e11f3",
+"jugadores": 18
+},
+"468": {
+"antes": "79e73813a53723419f674032fe42bd0527371ff20c50537a220f23fe9564effd",
+"despues": "7e3f68a54f62a70f7615473f9274516b49f65a93a16fcf4d0d2bfe899b1b19bf",
+"jugadores": 13
+},
+"469": {
+"antes": "00cc389b6f9bbc05dc0b44e2c72845826829e3bb89842f75e21e4e5939a56f78",
+"despues": "a18ec5587a9f4b39168690960f419243779f1b1d3a75fb75eb23d5236177c50a",
+"jugadores": 12
+},
+"470": {
+"antes": "273157386801b0ee37889bbec318ee0f12c4551233d356bcde4f54c48384471f",
+"despues": "d9fa234cc0b712376006f2412a2e7d6629f4a1519cc3e5a0826354d4d970ecc5",
+"jugadores": 10
+},
+"471": {
+"antes": "acf467fc670fad5aebf45a88f631e2348268c1f5520187c933afdea84c6be5f4",
+"despues": "db76a8ef198e719d7ca47357c8cdfe9400389e4f3a3ac2e28ae2402ce3652e50",
+"jugadores": 8
+},
+"472": {
+"antes": "4d7713a616804d1235c094311223bad5a564caac2bb282979692d443e4b11b5f",
+"despues": "e6f4f148e6cde484dcbd2983953d7175d32b4e9b56b321c6986655d1251a9b8d",
+"jugadores": 14
+},
+"473": {
+"antes": "fb2f949a9fa6d5058cd654aebfe68865da2d29d982fa7c7f64ca0906a209e008",
+"despues": "2b4b0acb49e39a172a15cb45e23f1bff30298a3ab24af5ad54391d6ec42ccac0",
+"jugadores": 10
+},
+"474": {
+"antes": "4a8613ddeb86e4905140cf2031c4468692807ae21650b1c8147f7cd253058456",
+"despues": "5f34db2a418821f4e6b1bfd6900cc19f4e47d0f50196902d357f997cec371d9a",
+"jugadores": 9
+},
+"475": {
+"antes": "04894e8210464117f5eaa04e65bbef30bc5918226bb254f51b4035cbc10fd01f",
+"despues": "b8cb5ed6d78332fcb5274112da09e8a8185004bc8c9e39de1c835413d18f4c7c",
+"jugadores": 16
+},
+"476": {
+"antes": "45b9b1a760a4743410244fcece9005cb07a64aeb23c2e210b7cd1028a4e7cc80",
+"despues": "fe0fc2ac6ed8fa202c83e913b7b4fc1464b016b303417b76c7b79caec037b7d8",
+"jugadores": 5
+},
+"477": {
+"antes": "b31c2dd77c9f25417ddef811bf299a14fa5935a6b4ae5f5b9b9914b51917c86a",
+"despues": "d29bfde566fa91048fb789db3d441e2d289a6264c85424322268a38007a4b9a7",
+"jugadores": 7
+},
+"478": {
+"antes": "2acc0ae3f18966564ac8ccf3a448bc36d709effaa9c2b50304e2fab229d28b92",
+"despues": "af0f25dcdcab3e3bbb4df2a9b95b020438fb5b59847f89e42ef6f887f6c1a97d",
+"jugadores": 14
+},
+"479": {
+"antes": "20d74d28e344e14715216695125dab0689102033702339f5fa3a9f0f91018ac2",
+"despues": "d596260ae10d33a9a1e507c184e429fa71301ddfaf5c476ab443d99b05eb5bf4",
+"jugadores": 12
+},
+"480": {
+"antes": "ed0b780c0c366c1ebd983ece6b49b2169ea0c9570fb63dee05c93ff178bdbb83",
+"despues": "f6477c7539aef778cbbae94ce7643d6483197e6b258734be132fc8fbd0d5f22f",
+"jugadores": 9
+},
+"481": {
+"antes": "96166e5fc489084e860e3787671febaa760dce641f696cd3a330c27451d8f63a",
+"despues": "714c9f6a32248d9afc97740469e2cdcf3a67448db46e1f7dd3d7da0210d57114",
+"jugadores": 17
+},
+"482": {
+"antes": "811f622ed512a6e2c91d236d6239bd92e834f8c03f8648dc5e10d8a759f12fa7",
+"despues": "7edcb760fe3277d255bfe0d3fe96eb9d2b06518f04b17783e214df9049941a93",
+"jugadores": 12
+},
+"483": {
+"antes": "e3ea7b449697d4c5ab778aa56e4793dee71ca12af491a23c50969526dc18328c",
+"despues": "19621b8bdcce7099ed09ce23525faf99451f3c65836bcff06123bd92b2255e08",
+"jugadores": 9
+},
+"484": {
+"antes": "9eb68a032b99f27911842373bb5691576a426dbcd44d043de0832ddc5f79706c",
+"despues": "f0b2497dbc2a17a6b48abf32e9213819bf6933c5b3515211864add813a107eec",
+"jugadores": 11
+},
+"485": {
+"antes": "e1fcf0478609d1adfde0a88555ddce07c61bb98c9b2af147a2f1374f16c7899e",
+"despues": "e755503f4c515c038a4deef4f2bb610adbf8a67332d9b8a63a989694898fd0f7",
+"jugadores": 17
+},
+"486": {
+"antes": "591c09ef563e6f89c0bd85de56a96c3fc5d5e814b235ea6f18fbea031d5e5c18",
+"despues": "21ef6674d3936ca4b70ef52d14abbc43952de9835fdd81414e3bce80ca7bac3b",
+"jugadores": 11
+},
+"487": {
+"antes": "724432cea726c1d988ae126fb1b8604ee039af94d5196c2b51976300e8b8cbab",
+"despues": "44bd5ac0e6b3876ea6edbf56c11d2f4c36c293234f1dbdbd1787903321b4fdf2",
+"jugadores": 9
+},
+"488": {
+"antes": "5bdf27df0f9d666cf3adc0967583823dd264aa7d9eaf3ded27db5db625debbba",
+"despues": "112bc0d1f346f43ae8c6ab62f13f0ffe4ce2e2594ff134b4dcbcb39f2f090095",
+"jugadores": 12
+},
+"489": {
+"antes": "a2f4ca119ce65cb26a0c745b2b142930da926d03dd3923482241d5d1367d05f1",
+"despues": "acecbb78f86a99bb621cf0730ca5a2639a1bae64b606ac34fe41ef7d45a82c56",
+"jugadores": 12
+},
+"490": {
+"antes": "85dc0d4a377c513253244738d9d3eedd75f2699b8eb6b71af9de2c56c4fe59ac",
+"despues": "040feea30e5ee8bd4997b5efcd1e2a0d1433a91e22819424a1b2e18af978fbae",
+"jugadores": 12
+},
+"491": {
+"antes": "e84ec220b3f1b59e3ce9efcafb8bec94db4803ae0822343b43e8fc4e85a923d2",
+"despues": "2ef17912246c8d853b8e3c6b6d5500f5ddddb237a0983a50e0b86838d188b510",
+"jugadores": 15
+},
+"492": {
+"antes": "5676716cc44e9f59d0c691467477bbe8d04c39807f1440961e3001bd5819095e",
+"despues": "818164310a56986af686ea356992df1fae9719503e924ddf99a69fda1d1da374",
+"jugadores": 8
+},
+"493": {
+"antes": "c37e8e7eb6b92d95a36f50d2a3fe43eb87e5954c530272ea2550e85d3f49b588",
+"despues": "0e409c68920c87dd916c479b49dfb284e7264d4a629efd5ed4f1eac92222235c",
+"jugadores": 13
+},
+"494": {
+"antes": "ca746191ba318d162b19563e45f56883a0dccd6582af743a3e66ced4e326dd1d",
+"despues": "d0ea9ba01291f97adbdbf85d9cc094abe51efa1f17f289cbae0f26077ca091c1",
+"jugadores": 15
+},
+"495": {
+"antes": "1828295d7fa4f5f562b722e30b5bafbfd4298072f5bd7543c4573b052ea23dbb",
+"despues": "5165f5cb0b29807c98e8a0f4be675624439f223d6acb3a6e1233ebe1f951e40b",
+"jugadores": 11
+},
+"496": {
+"antes": "3b4f20fbb19524025de6f5638c0f2d82c688703676f8a33640447a5f7f249f44",
+"despues": "22c0e8f4d26fb8067000789c35d39d4e129ee07a7dbd9aaff06c6e623a9de872",
+"jugadores": 9
+},
+"497": {
+"antes": "d93bc7a00fd50af7a7948c7b5c12344fa428ec98ff961ab11ed73dada1bff02e",
+"despues": "0f986edca67dbceee8d608eea88ff6486b6011a8a84694ab1c3bee261ffb28da",
+"jugadores": 20
+},
+"498": {
+"antes": "f9e4a8a716a57b7999c3f8f428505953b35553da6a48ab53df2c80ee2921be68",
+"despues": "54c022296de629faa75b26bb9065d8338421a0c43765b20e0566c3aff1800299",
+"jugadores": 14
+},
+"499": {
+"antes": "9b59b2793110a02165054d0bdd3b39415795f09856d029156de64dc2b37669b9",
+"despues": "64378235a4414df755bae99588c05fce0661ebb4f331f757c7ec88bb8148b55e",
+"jugadores": 12
+},
+"500": {
+"antes": "d0612a64418b60322f6dec5bd61665dda8e42fd97f04a0301925ef7fb4064374",
+"despues": "106d6a3faadb42a78709e770f1342d64c7f0a9da4dd24121fc5a85bd5c747971",
+"jugadores": 20
+},
+"501": {
+"antes": "1ed5b3a64ca2156374eaaf6aeb72621df1583581511b5a68bd1a5620b35110e4",
+"despues": "b6b0d1df3bc1c9f90c6f22ed5e89602e6eccc8f8742f31092e3c98a6fb3ef55b",
+"jugadores": 12
+},
+"502": {
+"antes": "da55439ec3cac19d05094282bfe7c4380334dd49d159c366016dcdbfd603d4ee",
+"despues": "2f0f9a6941ad0b7328053528b328d9bd260b9b3f0e59362736a48e4d0ef5d852",
+"jugadores": 13
+},
+"503": {
+"antes": "f5f612a9ac5e12d934e24ef5e024af41204199e7b200601921121e74a0630e95",
+"despues": "e8b71ba9f52f22e74a9f93c0ad98e4c02057f35a1c543febb52f6be160b536bc",
+"jugadores": 12
+},
+"504": {
+"antes": "2ed50c5b55ba4c4c4db53614c77f5ef2463ae1070a508f22460cfdd089915dd3",
+"despues": "68a593518fec2000d54c16bf5ae93efe96409af1a2008bd3eee496fa31a1b09b",
+"jugadores": 11
+},
+"505": {
+"antes": "54a94bae26f1133c0263139929f34870f72063ea33844004ac60e5c1a69a32c2",
+"despues": "5564863bfc1b88fa12fe44f7c5dee56cde458e38fd16d31492effc066f3e6a56",
+"jugadores": 15
+},
+"506": {
+"antes": "73eb5fd7ddb25b7984bf8349a1dbecd33bfb52cdad16c26390217ad44a5bb56e",
+"despues": "e5809e6754a66dd288349e5b69f499ffe07e22746231a8e01aff692a1fdbbd8d",
+"jugadores": 16
+},
+"507": {
+"antes": "0a37023a721506e23634911e70766beef3be97909b68761920edca3339a6146f",
+"despues": "e1fff0a8ceb99cea6fd6f556a203e811a65f9e4fa2510fdf4f7819e8f9362cd1",
+"jugadores": 18
+},
+"508": {
+"antes": "1f93e11debc2a63f2a2202f7654c76d90f05ca5e9a885c090cf08e7e4137ce27",
+"despues": "2243e2cbdf1fd20b46088a22cb33732267069bc1bbc8905fc10fac780059ebfd",
+"jugadores": 17
+},
+"509": {
+"antes": "9ea106e8da89611fef2bfd1f1c7dea959b726757c8092178565d91c6f640d8dc",
+"despues": "d629e468245d88fd7538e1555bda6607a3aec0a84e9c375c1cf8bf9c5d79271f",
+"jugadores": 16
+},
+"510": {
+"antes": "f752b53d446780687c69bf68a2aac3853b04e29f69c20ee8a9dbc96c7f86c936",
+"despues": "c5d9d47fa06073eeb9e7fc50841ece0b031c31ca3d5c77ba9dba3aaad3d4a2f9",
+"jugadores": 11
+},
+"511": {
+"antes": "bc1e5a85700e68805e955c111e47d242f0335fb7f14692d94857b2ce53ea7781",
+"despues": "47ee470e74383781b52205725a3f94e7d092b1824e5814e74885ab3b987e8977",
+"jugadores": 11
+},
+"_resumen": {
+"h_sin_bb100": 3852,
+"niv_sin_bb100": 3852,
+"h_m_exacto": 4757,
+"niv_m_exacto": 4757,
+"con_periodo": 2878
+},
+"_version": "meter_manos_winrate v4 28-nov",
+"_script_sha256": "0182820a10355fa1a92bd90f489c2d87e2e2705cc0a99166cc049aab30501c9d",
+"_base_sha256": "ffdab60f35153aa0a5e9388cdb34a0c9814efabe34bdb761b0896a2c7c303b70"
+}

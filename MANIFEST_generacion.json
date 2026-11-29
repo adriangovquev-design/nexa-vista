@@ -1,0 +1,53 @@
+{
+ "generacion": "fichas-29nov-v1",
+ "sin_secretos": true,
+ "corpus": {
+  "zips_sha256": {
+   "corpus/1A-VcijVdsgzCmzjE6MD0y5JQJav-thXX.zip": "02afaac1fa46c5b86c0f19d690b2ca55eff2f2b85a17da50b9643716fb6816dd",
+   "corpus/1FGWqThrlGePmowBYq0rgBi9Z6tqjEsmV.zip": "f0ba1762192db94d0ba132d08d34492c3eeafeb1db24f0702203d1345267bf8f",
+   "corpus/1HE-EhDS9zKEH2_47YYBuSvbaMXNMwZ9s.zip": "b48e76f9f40d2932f5022b1370058b5e5f4077010cdecc079ed4617013b70943",
+   "corpus/1eT9dc8wxG9GSTgG_7hxiKwZIoz-DDJU-.zip": "00633eca9643ffdf7ee13404718ccf847c3d0b3e7d749c7b475a6c2c9b598412",
+   "corpus/1iRs00Yg7KFFs1mHdzZRsOAr-grzGLCiF.zip": "aa17181fd4d96081981cdfdd458a4c5eed22687546e9d7d2ca9f069bff30e3ff"
+  },
+  "unicas_validas_stats": 3235251,
+  "unicas_parse": 3236057
+ },
+ "codigo": {
+  "Nexa_lector_stats_stake": "0440e8d6",
+  "parse_py_sha": "9dc7568215c4069c",
+  "clasif_py_sha": "9b9b07ec2fb3134f",
+  "clasificar_jugadores": "9152cbf2 (C05-1)",
+  "inyectores": [
+   "construir_entradas.py",
+   "meter_stats.py",
+   "hacer_li.py",
+   "hacer_fs.py",
+   "hacer_tam.py",
+   "meter_manos_winrate.py v4"
+  ]
+ },
+ "filtros": {
+  "niveles": [
+   "10-20-40",
+   "25-50-100",
+   "50-100-200",
+   "100-200-400"
+  ],
+  "micros": "fuera",
+  "sin_straddle": "fuera (nivel SB-BB-SS, sin ficha)",
+  "bomb_pots": "fuera de stats",
+  "cuarentenas": "incompletas, board mal leído, UNRESOLVED, BP_CANDIDATE"
+ },
+ "referencias": {
+  "TOP10": "referencias_stake.py sobre 0440e8d6 (sin gate C04 todavía)",
+  "ganador": "definición vigente de calcular_fichas_comparadas (GAN_MIN_MANOS/GAN_MIN_BB100); ganador v1 NO aplicado"
+ },
+ "campos_conservados_de_e893095a51": [
+  "vj",
+  "bp",
+  "av",
+  "no",
+  "vs"
+ ],
+ "evidencia": "consejos n≥100 o Wilson fuera de rango (hipótesis, no EV); sizing tells y showdown = pista"
+}

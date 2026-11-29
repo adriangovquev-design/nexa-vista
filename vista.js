@@ -5,14 +5,14 @@ const BG={v:'rgba(63,166,107,.28)',a:'rgba(74,143,220,.28)',r:'rgba(217,83,79,.2
 const CC=(v,lo,hi,cl)=>cl!=='g'||lo==null?cl:(v<lo?'a':v>hi?'r':'v');
 const CW=(v,lo,hi,cl,n)=>n!=null&&n<30&&!CLARA(v,n,lo,hi)?'w':CC(v,lo,hi,cl);
 const BGL={v:'rgba(63,166,107,.12)',a:'rgba(74,143,220,.12)',r:'rgba(217,83,79,.12)',y:'rgba(212,167,58,.14)',g:BG.g,w:BG.w};const BGN=(c,n)=>n!=null&&n<100&&c!=='w'?BGL[c]:BG[c];const VC=c=>c==='w'?'inherit':COL[c];
-const TXT={v:'En rango',a:'Juega menos',r:'Juega más',y:'En el límite',g:'Muestra corta',w:'⚠ Muestra muy corta (pista, no consejo)'};const POCAS=200;
+const TXT={v:'En rango',a:'Juega menos',r:'Juega más',y:'En el límite',g:'Muestra corta',w:'⚠ Muestra muy corta'};const POCAS=200;
 const LAB={vpip:'VPIP',pfr:'PFR','3b':'3bet',rfi:'RFI (open)',flop_bet:'Bet en flop',turn_bet:'Bet en turn',river_bet:'Bet en river',river_raise:'Raise en river',river_call:'Call en river','3bet':'3bet','4bet':'4bet'};
 const POS={STR:'straddle'};const CAL={pre:'Preflop',flop:'Flop',turn:'Turn',river:'River'};
 const f1=x=>x==null?'—':String(Math.round(x*10)/10).replace('.',',');
 const mil=n=>n==null?'—':Number(n).toLocaleString('es-ES');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const rg=(lo,hi)=>lo==null?'—':f1(lo)+'–'+f1(hi)+' %';
-const tag=(cl,n)=>`<span class="tag" style="background:${COL[cl]}${cl==='w'?';font-weight:700':''}">${n===undefined||cl==='g'||cl==='y'||cl==='w'?TXT[cl]:n===null?'n desconocido · '+(cl==='r'?'por encima':cl==='a'?'por debajo':'en rango'):n<30?'Muestra corta · '+(cl==='r'?'por encima':cl==='a'?'por debajo':'en rango'):TXT[cl]}</span>`;
+const tag=(cl,n)=>`<span class="tag" style="background:${COL[cl]}${cl==='w'?';font-weight:700':''}">${cl==='w'?TXT.w+(n!=null?' · n='+n:'')+' · pista, no consejo':n===undefined||cl==='g'||cl==='y'?TXT[cl]:n===null?'n desconocido · '+(cl==='r'?'por encima':cl==='a'?'por debajo':'en rango'):n<30?'Muestra corta · '+(cl==='r'?'por encima':cl==='a'?'por debajo':'en rango'):TXT[cl]}</span>`;
 function CLS(P,s){const C=(P.cl||{})[s==='TOTAL'?'T':s];if(!C)return['',''];const c=C.c;
 const li=a=>(a||[]).map(x=>`<li style="margin:1px 0">${esc(x)}</li>`).join('');
 const b=`<div style="margin-top:3px;display:flex;gap:4px;align-items:center;flex-wrap:wrap"><span style="display:inline-block;background:${c};color:#fff;border-radius:6px;padding:1px 7px;font-size:10px;font-weight:500">${esc(C.e)}</span><span data-tg="nxcl" role="button" style="cursor:pointer;font-size:9px;border:1px solid ${c};color:${c};border-radius:8px;padding:0 5px;white-space:nowrap">Por qué ▾</span></div>`;

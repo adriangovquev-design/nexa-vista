@@ -1,12 +1,12 @@
 {
  "codigo": {
-  "analizar.py": "30aec82a9efce7ab066eb0cd45fe07b7b8cb8cee460a5504bcbeba76f679d18e",
+  "analizar.py": "fdd79553307bf33be96fe2cfe508e331fb3efdf31e3a076be23a6a929de702aa",
   "clasif.py": "9b9b07ec2fb3134ff5c1033428528933f1b535871c47ebebfceb82fa23722ffd",
   "clasificar_jugadores.py": "18c2e37d605ffb467a32f9ec18ec90641456b8a9fcbb869f1594f1fc83768d93",
   "construir_entradas.py": "32ddf428dfe908cc846dd3acb44852d5faff600f9147a4ff80d6b3119b62caaa",
   "explotaciones.py": "9de71f64a36ea2a7e83bfdc6db688b64d24c3e382c4548676a4b7c71f7cc50dc",
   "exportar_pagina_nexa.py": "c0a15170de8a42baa28e4d295863e474c80fbfdf3dabbf1b97981871e3ad645f",
-  "hacer_e2.py": "9a8f95bd33ac55f0a1ddcf24a301757ac6962467510247bfcd22c03c7a71ae1d",
+  "hacer_e2.py": "743891d24a37e81913676668153e53aab24092b73034c12a3324f19fbe2bb27d",
   "hacer_fs.py": "596510ff0edbd63cf2a8277e2415650fb5687f18082656f32635d0599e51ddc3",
   "hacer_li.py": "dd6322453bb478e6c2a15a894be5af88cb6a98213e65929694b62e3ffca8f3a7",
   "hacer_tam.py": "7caff9c72c12bb52668f8739dc2048f7b898947b661f8d5bd76a5d45d91e5403",
@@ -28,7 +28,7 @@
   "bomb_pots": "fuera",
   "consejos": "provisional (decisión A de Adrián)",
   "cuarentena_806": "fuera (ids_806)",
-  "e2": "[A DL-predictivo, B media+δ c=1 suelo] provisional",
+  "e2": "[A DL-predictivo, B media+δ c=1 suelo] provisional; etiquetas GPT v3",
   "lectores": "fuera (solo 5 zips WPT)",
   "micros": "fuera",
   "niveles": [
@@ -40,7 +40,7 @@
   "sin_straddle": "fuera"
  },
  "ganador": "TOP10 oficial por stake exacto (referencias_stake 0440e8d6); ganador v1 NO aplicado",
- "generacion": "fichas-29nov-v3",
+ "generacion": "fichas-29nov-v3b",
  "salidas": {
   "d/000.bin": "d65e9d8d5c5211d403e9c210cfd383e3990a5dbba30082683d2d3c82e9e66357",
   "d/001.bin": "3f7afb1d6a8c6a0158c319754a78a0a2ab13cf7434be5f444f17e1576c2e17ec",
@@ -556,7 +556,7 @@
   "d/511.bin": "0624344b68a4763ed736986360174e5cad7afd768251265e424221bae4131d7e",
   "d/MANIFEST_m.json": "eb238e86c2235eb7ad6685f1114253681ac2a7e3af7248fb740e364f77125666",
   "d/i.bin": "1fa513950b544dacb60812ede2eeefa3d8c621ac75078e3fd6162874641eb550",
-  "vista.js": "f8d4b49b06d5efcb07d0380fd2820c7e577609932c9905d2cdabe075c800f176"
+  "vista.js": "eb84616277af676c6de8322f68a96a68bf738b356f6326e99901f74b9c5cd2e1"
  },
  "sin_secretos": true
 }

@@ -14,7 +14,7 @@ window.NXL=async function(K,stake,mesas){var el=document.getElementById('nxw');t
 if(typeof mesas[0]==='string')mesas=[['',mesas]];mesas=mesas.map(function(m){return[m[0],m[1],m[2]||stake,m[3]||'']});var SB=function(x){return parseFloat(String(x).split('-')[0])||0};mesas.sort(function(a,b){return SB(b[2])-SB(a[2])});
 var key=await crypto.subtle.importKey('raw',Uint8Array.from(atob(K),function(c){return c.charCodeAt(0)}),'AES-GCM',false,['decrypt']);
 var vj=L(BASE+'plantillas.js?t='+TB).then(function(){return L(BASE+'vista.js?t='+TB)});
-var ns=await dec(key,BASE+'d/i.bin?t='+TB),set=new Set(ns);var res={},cub={};
+var ns=await dec(key,BASE+'d/i.bin?t='+TB),set=new Set(ns);try{window.NXT3=await dec(key,BASE+'d/t3.bin?t='+TB)}catch(e){window.NXT3=null}var res={},cub={};
 mesas.forEach(function(m){m[1].forEach(function(p){var n=buscar(p,ns,set);res[p]=n;if(n)cub[fnv(n)]=1})});
 var cs=await Promise.all(Object.keys(cub).map(function(j){return dec(key,BASE+'d/'+('00'+j).slice(-3)+'.bin?t='+TB)}));var R={};cs.forEach(function(c){Object.assign(R,c)});
 var sub={},av={},lab={},notas=[];
